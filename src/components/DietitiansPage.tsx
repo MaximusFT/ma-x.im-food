@@ -12,7 +12,7 @@ const collection = recipes.filter((recipe) => recipe.collection === 'dietitians'
 const days = [...new Set(collection.map((recipe) => recipe.day))].sort((a,b)=>a-b);
 
 export function DietitiansPage() {
-  const [day, setDay] = useState(3);
+  const [day, setDay] = useState(days[0] ?? 0);
   const [query, setQuery] = useState('');
   const [selectedRecipe, setSelectedRecipe] = useState<Recipe | null>(null);
   const { basket, addRecipe } = useBasket();
@@ -23,7 +23,7 @@ export function DietitiansPage() {
     <div className="max-w-3xl">
       <span className="inline-flex items-center gap-2 rounded-full bg-green-50 px-3 py-2 text-sm font-semibold text-[#15803d]"><Users size={17} /> Исходные присланные меню</span>
       <h1 className="mt-5 text-4xl font-medium tracking-tight sm:text-6xl">От диетологов</h1>
-      <p className="mt-5 text-lg leading-8 text-gray-600">21 блюдо с семи фотографий. Сохранены номера дней 3, 4, 5, 7, 8, 9 и 10. Состав и количества сохранены по фотографиям. Закладки на двоих: исходные количества на человека удвоены. Доступны пересчёт ингредиентов и общие покупки.</p>
+      <p className="mt-5 text-lg leading-8 text-gray-600">24 блюда с восьми фотографий. Сохранены номера дней 2, 3, 4, 5, 7, 8, 9 и 10. Состав и количества сохранены по фотографиям. Закладки на двоих: исходные количества на человека удвоены. Доступны пересчёт ингредиентов и общие покупки.</p>
       <p className="mt-3 leading-7 text-gray-600">Адаптирован только способ приготовления там, где полезен Thermomix. Яйца варим отдельно на плите, жарку оставляем на сковороде. Слабосолёный лосось в тостах и овсяноблине используется как есть — запекать его не нужно.</p>
     </div>
     <section className="mt-7 rounded-3xl border border-gray-200 bg-gray-50 p-5 text-sm leading-6 text-gray-700 sm:p-6" aria-label="Как перенесены исходники">
@@ -51,7 +51,7 @@ export function DietitiansPage() {
       })}
       {visible.length===0 && <p className="rounded-2xl bg-gray-50 p-6 text-gray-600">В выбранном дне ничего не найдено. Попробуйте «Все дни» или другое слово.</p>}
     </div>
-    <p className="mt-10 text-sm leading-6 text-gray-500">Источник — семь присланных фотографий меню. Дни, которых нет на фотографиях, не добавлены. Кофе и чай без добавок из подписи фотографий не включены в расчёт блюд.</p>
+    <p className="mt-10 text-sm leading-6 text-gray-500">Источник — восемь присланных фотографий меню. Дни, которых нет на фотографиях, не добавлены. Кофе и чай без добавок из подписи фотографий не включены в расчёт блюд.</p>
     {selectedRecipe && <RecipeModal recipe={selectedRecipe} onClose={()=>setSelectedRecipe(null)}/>}
   </div>;
 }

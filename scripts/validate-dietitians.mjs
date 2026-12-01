@@ -3,11 +3,30 @@ import { readFile } from 'node:fs/promises';
 import { dietitianProducts } from '../content/dietitians/catalog.mjs';
 const all=JSON.parse(await readFile(new URL('../src/generated/recipes.json',import.meta.url),'utf8'));
 const recipes=all.filter(r=>r.collection==='dietitians');
-assert.equal(recipes.length,21);
-assert.deepEqual([...new Set(recipes.map(r=>r.day))],[3,4,5,7,8,9,10]);
-for(const day of [3,4,5,7,8,9,10]) assert.deepEqual(recipes.filter(r=>r.day===day).map(r=>r.category),['Завтраки','Обеды','Ужины']);
+assert.equal(recipes.length,24);
+assert.deepEqual([...new Set(recipes.map(r=>r.day))],[2,3,4,5,7,8,9,10]);
+for(const day of [2,3,4,5,7,8,9,10]) assert.deepEqual(recipes.filter(r=>r.day===day).map(r=>r.category),['Завтраки','Обеды','Ужины']);
 const get=(day,meal)=>recipes.find(r=>r.id===`dietitian-day-${day}-${meal}`);
 const amount=(day,meal,id)=>get(day,meal).ingredients.filter(i=>i.productId===id).reduce((sum,i)=>sum+i.amount,0);
+// Day 2 source quantities, doubled for two people, with no dietary substitutions.
+assert.equal(amount(2,'breakfast','eggs'),4);
+assert.equal(amount(2,'breakfast','tomato'),360);
+assert.equal(amount(2,'breakfast','pepper'),160);
+assert.equal(amount(2,'breakfast','onion'),60);
+assert.equal(amount(2,'breakfast','olive-oil'),10);
+assert.equal(amount(2,'breakfast','wholegrain-bread'),120);
+assert.equal(amount(2,'lunch','chicken'),280);
+assert.equal(amount(2,'lunch','sweet-potato'),400);
+assert.equal(amount(2,'lunch','zucchini'),200);
+assert.equal(amount(2,'lunch','carrot'),160);
+assert.equal(amount(2,'lunch','olive-oil'),16);
+assert.equal(amount(2,'dinner','tuna'),240);
+assert.equal(amount(2,'dinner','chickpeas-cooked'),200);
+assert.equal(amount(2,'dinner','eggs'),2);
+assert.equal(amount(2,'dinner','cucumber'),200);
+assert.equal(amount(2,'dinner','tomato'),200);
+assert.equal(amount(2,'dinner','olive-oil'),10);
+assert.equal(get(2,'dinner').ingredients.find(i=>i.productId==='lemon-juice').amount,null);
 // Independent source-photo regression checks: quantities below are full two-person batches.
 for(const day of [7,8,10]){
  assert.equal(amount(day,'breakfast','salted-salmon'),140);
@@ -64,4 +83,4 @@ for(const r of recipes){
   assert.ok(Math.abs(sum-r.nutritionTotal[key])<0.001);
  }
 }
-console.log('Validated all 21 source-photo recipes: salted salmon, original quantities, cooked weights, original units, unquantified garlic and honest missing nutrition.');
+console.log('Validated all 24 source-photo recipes: salted salmon, original quantities, cooked weights, original units, unquantified garlic and honest missing nutrition.');
