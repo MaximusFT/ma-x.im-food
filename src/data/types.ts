@@ -50,6 +50,7 @@ export type Recipe = {
   // Reference serving values retained only for planned daily totals.
   nutrition?: NutritionValues;
   nutritionTotal?: NutritionValues;
+  showServingNutrition?: boolean;
   estimatedYieldGrams?: number;
   nutritionVariations?: Array<{ title: string; additions: Ingredient[]; nutritionTotal: NutritionValues; estimatedYieldGrams: number }>;
   portionWeight?: string;

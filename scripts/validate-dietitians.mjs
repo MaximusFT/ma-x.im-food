@@ -8,13 +8,16 @@ assert.deepEqual([...new Set(recipes.map(r=>r.day))],[2,3,4,5,7,8,9,10]);
 for(const day of [2,3,4,5,7,8,9,10]) assert.deepEqual(recipes.filter(r=>r.day===day).map(r=>r.category),['Завтраки','Обеды','Ужины']);
 const get=(day,meal)=>recipes.find(r=>r.id===`dietitian-day-${day}-${meal}`);
 const amount=(day,meal,id)=>get(day,meal).ingredients.filter(i=>i.productId===id).reduce((sum,i)=>sum+i.amount,0);
-// Day 2 source quantities, doubled for two people, with no dietary substitutions.
+// Day 2 quantities, including the updated shakshuka on a two-person basis.
+assert.equal(get(2,'breakfast').showServingNutrition,true);
+assert.equal(get(2,'breakfast').estimatedYieldGrams,800);
+assert.equal(get(2,'breakfast').nutritionTotal.kcal / 2,372.6);
 assert.equal(amount(2,'breakfast','eggs'),4);
-assert.equal(amount(2,'breakfast','tomato'),360);
-assert.equal(amount(2,'breakfast','pepper'),160);
+assert.equal(amount(2,'breakfast','baresa-tomatoes'),360);
+assert.equal(amount(2,'breakfast','green-bell-pepper'),160);
 assert.equal(amount(2,'breakfast','onion'),60);
 assert.equal(amount(2,'breakfast','olive-oil'),10);
-assert.equal(amount(2,'breakfast','wholegrain-bread'),120);
+assert.equal(amount(2,'breakfast','wholegrain-bread'),100);
 assert.equal(amount(2,'lunch','chicken'),280);
 assert.equal(amount(2,'lunch','sweet-potato'),400);
 assert.equal(amount(2,'lunch','zucchini'),200);
