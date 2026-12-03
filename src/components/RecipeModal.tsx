@@ -3,7 +3,7 @@
 import { Check, ChefHat, Clock3, Minus, Plus, ShoppingBasket, Users, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import type { Recipe } from '@/data/types';
-import { formatIngredientQuantity } from '@/lib/format';
+import { formatIngredientQuantity, formatRecipeStep } from '@/lib/format';
 import { useBasket } from './BasketProvider';
 import { RecipeNutrition } from './RecipeNutrition';
 import { RecipeScaleControl } from './RecipeScaleControl';
@@ -89,7 +89,7 @@ function RecipeModalContent({ recipe, onClose }: { recipe: Recipe; onClose: () =
               <p className="mb-3 mt-3 text-sm leading-6 text-gray-600">Оборудование: {recipe.equipment.join(' · ')}</p>
               <h2 className="mt-2 text-2xl font-semibold tracking-tight text-gray-950 sm:text-3xl">Приготовление</h2>
               <ol className="mt-6 space-y-5">
-                {recipe.steps.map((step, index) => <li key={step} className="grid grid-cols-[2.5rem_1fr] gap-4 leading-7 text-gray-700"><span className="flex size-10 items-center justify-center rounded-full bg-gray-950 text-sm font-semibold text-white">{index + 1}</span><p className="pt-1.5">{step}</p></li>)}
+                {recipe.steps.map((step, index) => <li key={step} className="grid grid-cols-[2.5rem_1fr] gap-4 leading-7 text-gray-700"><span className="flex size-10 items-center justify-center rounded-full bg-gray-950 text-sm font-semibold text-white">{index + 1}</span><p className="pt-1.5">{formatRecipeStep(step, recipe, servings)}</p></li>)}
               </ol>
             </section>
 

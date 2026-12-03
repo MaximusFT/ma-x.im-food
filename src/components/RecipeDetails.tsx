@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { ArrowLeft, Check, ChefHat, Clock3, Minus, Plus, ShoppingBasket, Users } from 'lucide-react';
 import { useState } from 'react';
 import type { Recipe } from '@/data/types';
-import { formatIngredientQuantity } from '@/lib/format';
+import { formatIngredientQuantity, formatRecipeStep } from '@/lib/format';
 import { useBasket } from './BasketProvider';
 import { RecipeNutrition } from './RecipeNutrition';
 import { RecipeScaleControl } from './RecipeScaleControl';
@@ -120,7 +120,7 @@ function RecipeDetailsContent({ recipe }: { recipe: Recipe }) {
                   <span className="inline-flex size-10 items-center justify-center rounded-full bg-gray-950 text-sm font-semibold text-white">
                     {index + 1}
                   </span>
-                  <p className="pt-1.5">{step}</p>
+                  <p className="pt-1.5">{formatRecipeStep(step, recipe, servings)}</p>
                 </li>
               ))}
             </ol>

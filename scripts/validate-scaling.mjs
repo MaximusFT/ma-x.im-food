@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import ts from 'typescript';
+import { homeRecipes } from '../content/extras/catalog.mjs';
 async function load(path) {
   const source = await readFile(new URL(path, import.meta.url), 'utf8');
   const compiled = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText;
@@ -8,7 +9,7 @@ async function load(path) {
 }
 const { servingsForIngredient } = await load('../src/lib/scaling.ts');
 const { aggregateShoppingList } = await load('../src/lib/shopping.ts');
-const { formatIngredientQuantity } = await load('../src/lib/format.ts');
+const { formatIngredientQuantity, formatRecipeStep } = await load('../src/lib/format.ts');
 const { nutritionPer100g } = await load('../src/lib/nutrition.ts');
 const near = (actual, expected) => assert.ok(Math.abs(actual - expected) < 1e-9, `${actual} != ${expected}`);
 near(servingsForIngredient(200, '230', 2), 2.3);
@@ -33,4 +34,26 @@ const total = { kcal: 1200, protein: 80, fat: 40, carbs: 130 };
 const factor = servings / 2;
 const scaled = Object.fromEntries(Object.entries(total).map(([key, value]) => [key, value * factor]));
 for (const key of Object.keys(total)) near(nutritionPer100g(scaled, 600 * factor)[key], nutritionPer100g(total, 600)[key]);
-console.log('Validated ingredient scaling, invalid amounts, ranges, fractional shopping persistence and nutrition per 100 g.');
+
+const soup = homeRecipes.find((entry) => entry.id === 'home-bouillabaisse');
+const fish = soup.ingredients.find((item) => item.productId === 'bouillabaisse-fish');
+const renderSoup = (servings) => soup.steps.map((step) => formatRecipeStep(step, soup, servings)).join('\n');
+const original = renderSoup(5);
+assert.match(original, /репчатый лук \(120 г\), светлую часть лука-порея \(80 г\)/);
+assert.match(renderSoup(6), /репчатый лук \(144 г\), светлую часть лука-порея \(96 г\)/);
+const targetServings = servingsForIngredient(fish.amount, '787,5', soup.servings);
+const halfBatch = renderSoup(targetServings);
+for (const item of soup.ingredients) {
+  const quantity = formatIngredientQuantity(item, targetServings, soup.servings);
+  assert.ok(halfBatch.includes(quantity), `Missing ${item.name}: ${quantity}`);
+}
+assert.match(halfBatch, /лука-порея \(40 г\)/);
+assert.match(halfBatch, /шафран \(0,05 г\).+\(15 мл из общего количества\)/);
+assert.match(halfBatch, /бульон \(350–400 мл\)/);
+assert.match(halfBatch, /креветки \(75–125 г\)/);
+assert.match(halfBatch, /120 °C \/ скорость 1/);
+assert.doesNotMatch(halfBatch, /\{\{/);
+const otherRecipe = homeRecipes.find((entry) => entry.id !== soup.id);
+assert.equal(formatRecipeStep(otherRecipe.steps[0], otherRecipe, 2), otherRecipe.steps[0]);
+
+console.log('Validated ingredient scaling, invalid amounts, ranges, fractional shopping persistence, nutrition per 100 g and scaled cooking steps.');

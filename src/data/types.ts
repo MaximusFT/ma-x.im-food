@@ -19,6 +19,7 @@ export type Ingredient = {
   minAmount: number | null;
   unit: string | null;
   quantity: string;
+  quantityPrecision?: number;
 };
 
 export type NutritionValues = { kcal: number; protein: number; fat: number; carbs: number };
@@ -38,6 +39,7 @@ export type Recipe = {
   methods: CookingMethod[];
   ingredients: Ingredient[];
   steps: string[];
+  scaleStepQuantities?: boolean;
   storage: string;
   substitutions: string;
   tolerance: string;
