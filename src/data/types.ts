@@ -48,13 +48,14 @@ export type Recipe = {
   nutritionNote?: string;
   status: 'approved' | 'testing';
   source: string;
-  collection?: 'fodmap' | 'home' | 'dietitians';
+  collection?: 'fodmap' | 'home' | 'dietitians' | 'waffles';
   menu?: 'document' | 'variety' | 'extras';
   meal?: string;
   // Reference serving values retained only for planned daily totals.
   nutrition?: NutritionValues;
   nutritionTotal?: NutritionValues;
   showServingNutrition?: boolean;
+  customServingWeight?: boolean;
   estimatedYieldGrams?: number;
   nutritionVariations?: Array<{ title: string; additions: Ingredient[]; nutritionTotal: NutritionValues; estimatedYieldGrams: number }>;
   portionWeight?: string;

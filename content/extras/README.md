@@ -2,6 +2,14 @@
 
 `catalog.mjs` импортируется генератором. Все рецепты коллекции `home` доступны в общем каталоге. Рецепты этой коллекции с категорией «Десерты» также показываются на `/desserts`.
 
+На `/waffles` выводятся рецепты с методом «Вафельница», включая домашние творожные вафли на рисовой муке. Закладки из присланных скриншотов хранятся в `waffles.mjs`. При отсутствующем выходе и неуказанной массе разрыхлителя рабочие ориентиры подписаны в соответствующих рецептах.
+
+Расчёт КБЖУ использует справочные данные ингредиентов из проекта, USDA и этикетки отдельных продуктов. Выход после готовки оценочный, фактический вес закладки можно ввести в карточке. Для мерных ложек и яиц используются весовые эквиваленты из `nutrition.mjs`.
+
+- [USDA FoodData Central](https://fdc.nal.usda.gov/download-datasets/) и [USDA SR28 для варёной сгущёнки](https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/reports/sr28fg01.pdf#page=340).
+- [Шелковый тофу Mori-Nu](https://www.morinu.com/soft), [сироп топинамбура Ummly](https://ummlyfood.com/en/p/jerusalem-artichoke-syrup-1400g), [соевый напиток Alpro](https://www.alpro.com/pl/produkty/napoje/alpro-sojowe-nieslodzone/), [кокосовая мука Bio Planet](https://bioplanet.pl/maka-kokosowa-bio-400-g-bio-planet/p329), [полужирный творог Mlekovita](https://mlekovita.com.pl/produkt/twarog-wiejski-poltlusty-1-kg-641).
+- [Подсказки Cookidoo по замесу в TM6](https://cookidoo.pl/foundation/pl/articles/tips-for-creating-recipes) и [температура готовности птицы](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
+
 Источники пользователя, получены 2026-11-21:
 
 - `шашлык и морковка.txt`: шашлык Саши, морковь по-корейски и вишнёвый компот.

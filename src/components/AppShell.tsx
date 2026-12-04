@@ -1,13 +1,14 @@
 'use client';
 
 import Link from 'next/link';
-import { BookOpen, CakeSlice, CheckSquare2, ShoppingBasket, Leaf, TableProperties, Users } from 'lucide-react';
+import { BookOpen, CakeSlice, CheckSquare2, Grid2X2, ShoppingBasket, Leaf, TableProperties, Users } from 'lucide-react';
 import { usePathname } from 'next/navigation';
 import { BasketProvider, useBasket } from './BasketProvider';
 
 const navigation = [
   { href: '/', label: 'Рецепты', icon: BookOpen },
   { href: '/desserts', label: 'Десерты', icon: CakeSlice },
+  { href: '/waffles', label: 'Вафли', icon: Grid2X2 },
   { href: '/fodmap', label: 'FODMAP', icon: Leaf },
   { href: '/dietitians', label: 'От диетологов', icon: Users },
   { href: '/food-table', label: 'Таблица', icon: TableProperties },
@@ -63,7 +64,7 @@ function NavigationShell({ children }: { children: React.ReactNode }) {
         className="fixed inset-x-0 bottom-0 z-40 border-t border-gray-200 bg-white/95 px-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] pt-2 backdrop-blur-xl xl:hidden"
         aria-label="Мобильная навигация"
       >
-        <div className="mx-auto grid max-w-lg grid-cols-5">
+        <div className="mx-auto grid max-w-lg grid-cols-6">
           {mobileNavigation.map((item) => {
             const active = item.href === '/' ? pathname === '/' || pathname.startsWith('/recipes/') : pathname === item.href;
             const Icon = item.icon;
