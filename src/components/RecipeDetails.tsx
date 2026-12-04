@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { useSearchParams } from 'next/navigation';
 import { ArrowLeft, Check, ChefHat, Clock3, Minus, Plus, ShoppingBasket, Users } from 'lucide-react';
 import { useState } from 'react';
 import type { Recipe } from '@/data/types';
@@ -26,7 +27,9 @@ function RecipeDetailsContent({ recipe }: { recipe: Recipe }) {
   const decreaseServings = () => setServings((current) => Math.max(0.1, current - 1));
   const increaseServings = () => setServings((current) => current + 1);
   const isHomeDessert = recipe.collection === 'home' && recipe.category === 'Десерты';
-  const isWaffle = recipe.collection === 'waffles';
+  const searchParams = useSearchParams();
+  const isWaffle = recipe.collection === 'waffles' ||
+    (recipe.methods.includes('Вафельница') && searchParams.get('from') === 'waffles');
 
   return (
     <div className="mx-auto max-w-7xl px-5 py-8 lg:px-8 lg:py-14">

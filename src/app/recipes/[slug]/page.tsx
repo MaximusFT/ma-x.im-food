@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import { Suspense } from 'react';
 import { RecipeDetails } from '@/components/RecipeDetails';
 import { getRecipeBySlug, recipes } from '@/data/recipes';
 
@@ -36,5 +37,9 @@ export default async function RecipePage({ params }: { params: Promise<{ slug: s
   const { slug } = await params;
   const recipe = getRecipeBySlug(slug);
   if (!recipe) notFound();
-  return <RecipeDetails recipe={recipe} />;
+  return (
+    <Suspense fallback={<div className="min-h-40" aria-busy="true" />}>
+      <RecipeDetails recipe={recipe} />
+    </Suspense>
+  );
 }

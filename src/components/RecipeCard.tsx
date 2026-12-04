@@ -6,7 +6,7 @@ import type { Recipe } from '@/data/types';
 import { useBasket } from './BasketProvider';
 import { formatNutrition, recipeNutritionPer100g } from '@/lib/nutrition';
 
-export function RecipeCard({ recipe, onOpen }: { recipe: Recipe; onOpen?: () => void }) {
+export function RecipeCard({ recipe, onOpen, href = `/recipes/${recipe.slug}` }: { recipe: Recipe; onOpen?: () => void; href?: string }) {
   const { basket, addRecipe, removeRecipe } = useBasket();
   const isSelected = basket.some((item) => item.recipeId === recipe.id);
   const usefulMethods = recipe.methods.filter((method) => method !== 'Thermomix').slice(0, 3);
@@ -28,7 +28,7 @@ export function RecipeCard({ recipe, onOpen }: { recipe: Recipe; onOpen?: () => 
         <h3 className="text-xl font-semibold leading-snug tracking-tight text-gray-950 transition group-hover:text-[#15803d]">
           {recipe.title}
         </h3>
-      </button> : <Link href={`/recipes/${recipe.slug}`} className="mt-6 block outline-none focus-visible:ring-4 focus-visible:ring-green-100">
+      </button> : <Link href={href} className="mt-6 block outline-none focus-visible:ring-4 focus-visible:ring-green-100">
         <h3 className="text-xl font-semibold leading-snug tracking-tight text-gray-950 transition group-hover:text-[#15803d]">
           {recipe.title}
         </h3>
@@ -71,7 +71,7 @@ export function RecipeCard({ recipe, onOpen }: { recipe: Recipe; onOpen?: () => 
           aria-label={`Открыть рецепт «${recipe.title}»`}
         >
           <ChevronRight size={20} />
-        </button> : <Link href={`/recipes/${recipe.slug}`} className="inline-flex size-12 shrink-0 items-center justify-center rounded-2xl border border-gray-200 text-gray-600 transition hover:border-gray-300 hover:bg-gray-50 hover:text-gray-950" aria-label={`Открыть рецепт «${recipe.title}»`}><ChevronRight size={20} /></Link>}
+        </button> : <Link href={href} className="inline-flex size-12 shrink-0 items-center justify-center rounded-2xl border border-gray-200 text-gray-600 transition hover:border-gray-300 hover:bg-gray-50 hover:text-gray-950" aria-label={`Открыть рецепт «${recipe.title}»`}><ChevronRight size={20} /></Link>}
       </div>
     </article>
   );
