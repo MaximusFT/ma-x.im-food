@@ -1,11 +1,15 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import ts from 'typescript';
 import { dietitianProducts } from '../content/dietitians/catalog.mjs';
+const formatSource = await readFile(new URL('../src/lib/format.ts', import.meta.url), 'utf8');
+const formatCode = ts.transpileModule(formatSource, { compilerOptions: { module: ts.ModuleKind.ESNext } }).outputText;
+const { formatRecipeStep } = await import(`data:text/javascript;base64,${Buffer.from(formatCode).toString('base64')}`);
 const all=JSON.parse(await readFile(new URL('../src/generated/recipes.json',import.meta.url),'utf8'));
 const recipes=all.filter(r=>r.collection==='dietitians');
-assert.equal(recipes.length,24);
-assert.deepEqual([...new Set(recipes.map(r=>r.day))],[2,3,4,5,7,8,9,10]);
-for(const day of [2,3,4,5,7,8,9,10]) assert.deepEqual(recipes.filter(r=>r.day===day).map(r=>r.category),['Завтраки','Обеды','Ужины']);
+assert.equal(recipes.length,30);
+assert.deepEqual([...new Set(recipes.map(r=>r.day))],[1,2,3,4,5,6,7,8,9,10]);
+for(const day of [1,2,3,4,5,6,7,8,9,10]) assert.deepEqual(recipes.filter(r=>r.day===day).map(r=>r.category),['Завтраки','Обеды','Ужины']);
 const get=(day,meal)=>recipes.find(r=>r.id===`dietitian-day-${day}-${meal}`);
 const amount=(day,meal,id)=>get(day,meal).ingredients.filter(i=>i.productId===id).reduce((sum,i)=>sum+i.amount,0);
 // Day 2 quantities, including the updated shakshuka on a two-person basis.
@@ -51,7 +55,7 @@ assert.equal(amount(3,'dinner','bulgur'),100);
 assert.equal(amount(3,'dinner','broccoli'),240);
 assert.equal(amount(3,'dinner','zucchini'),200);
 assert.equal(amount(4,'dinner','spinach'),100);
-assert.ok(get(4,'dinner').steps.some(s=>s.includes('300 г брокколи')));
+assert.ok(get(4,'dinner').steps.some(step=>formatRecipeStep(step,get(4,'dinner'),1).includes('150 г вместо шпината')));
 assert.equal(amount(5,'lunch','rice-cooked'),300);
 assert.equal(amount(8,'dinner','chicken-cooked'),400);
 assert.equal(amount(8,'dinner','lavash'),200);
@@ -69,21 +73,39 @@ assert.equal(amount(10,'dinner','yogurt'),120);
 assert.equal(get(9,'dinner').ingredients.find(i=>i.productId==='olive-oil').unit,'ч. л.');
 assert.equal(get(10,'dinner').ingredients.find(i=>i.productId==='garlic').amount,null);
 assert.ok(get(9,'lunch').ingredients.some(i=>i.productId==='fillet-unspecified'));
-assert.ok(!get(9,'lunch').nutritionTotal);
-assert.ok(!get(10,'breakfast').nutritionTotal); // source does not split the cucumber/tomato mass
+assert.match(get(9,'lunch').nutritionNote,/куриной грудкой/);
+assert.match(get(10,'breakfast').nutritionNote,/огурец и помидор приняты поровну/);
+assert.equal(amount(1,'breakfast','curd-5'),360);
+assert.equal(amount(1,'breakfast','wholegrain-bread'),110);
+assert.equal(amount(1,'lunch','shrimp'),300);
+assert.equal(amount(1,'dinner','turkey-mince'),300);
+assert.equal(amount(1,'dinner','milk-2.5'),80);
+assert.equal(amount(6,'breakfast','milk-2.5'),100);
+assert.equal(amount(6,'breakfast','suluguni'),40);
+assert.equal(amount(6,'lunch','potato-baked'),400);
+assert.equal(amount(6,'dinner','salmon'),400);
+assert.equal(amount(6,'dinner','rice'),100);
+assert.equal(amount(6,'dinner','lemon'),2);
+const scaledLunch = get(4,'lunch').steps.map(step=>formatRecipeStep(step,get(4,'lunch'),3)).join(' ');
+assert.match(scaledLunch, /3 ч\. л\. для запекания/);
+assert.match(scaledLunch, /15 г для салата/);
+assert.ok(!get(3,'lunch').ingredients.find(i=>i.productId==='water').includeInShopping);
 for(const r of recipes){
  assert.equal(r.servings,2);
  assert.ok(r.methods.length>0);
  assert.ok(!/NaN|undefined/.test(r.steps.join(' ')));
  assert.ok(!r.ingredients.some(i=>/без лактозы|без пшеницы|вешенки|зелёные перья/i.test(i.name)));
- if(!r.nutritionTotal)continue;
+ assert.ok(r.nutritionTotal.kcal>0);
+ assert.ok(r.estimatedYieldGrams>0);
+ assert.ok(r.scaleStepQuantities && r.showServingNutrition && r.customServingWeight);
+ for(const step of r.steps) assert.doesNotMatch(formatRecipeStep(step,r,1), /\{\{|аэрогрил/i, r.id);
  for(const [k,key] of ['kcal','protein','fat','carbs'].entries()){
   const sum=r.ingredients.reduce((total,i)=>{
    if(i.amount===null)return total;
-   const grams=i.amount*(i.unit==='шт.'?50:i.unit==='ч. л.'?5:1);
+   const grams=i.amount*({ 'шт.':50, 'ч. л.':4.5, 'мл':1.03, 'долька':7 }[i.unit] ?? 1);
    return total+dietitianProducts[i.productId][k+2]*grams/100;
   },0);
   assert.ok(Math.abs(sum-r.nutritionTotal[key])<0.001);
  }
 }
-console.log('Validated all 24 source-photo recipes: salted salmon, original quantities, cooked weights, original units, unquantified garlic and honest missing nutrition.');
+console.log('Validated all 30 source-photo recipes, cooked weights, scaled steps and nutrition.');

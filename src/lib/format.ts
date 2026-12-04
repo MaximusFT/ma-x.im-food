@@ -17,9 +17,9 @@ export function formatIngredientQuantity(ingredient: Ingredient, servings: numbe
 export function formatRecipeStep(step: string, recipe: Recipe, servings: number) {
   if (!recipe.scaleStepQuantities) return step;
 
-  // An optional amount or range describes part of an ingredient or an alternative.
-  return step.replace(/\{\{([a-z0-9-]+)(?::(\d+)(?:-(\d+))?)?\}\}/g, (reference, productId, first, last) => {
-    const ingredient = recipe.ingredients.find((item) => item.productId === productId);
+  // A line number selects another entry for the same product. An amount overrides the base measure.
+  return step.replace(/\{\{([a-z0-9.-]+)(?:#([1-9]\d*))?(?::(\d+)(?:-(\d+))?)?\}\}/g, (reference, productId, line, first, last) => {
+    const ingredient = recipe.ingredients.filter((item) => item.productId === productId)[Number(line ?? 1) - 1];
     if (!ingredient) return reference;
     const quantity = first === undefined ? ingredient : {
       ...ingredient,
