@@ -4,6 +4,7 @@ export type CookingMethod =
   | 'Varoma'
   | 'Духовка'
   | 'Сковорода'
+  | 'Вафельница'
   | 'Плита'
   | 'Без нагрева'
   | 'Только Thermomix'

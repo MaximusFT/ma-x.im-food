@@ -53,7 +53,13 @@ assert.match(halfBatch, /бульон \(350–400 мл\)/);
 assert.match(halfBatch, /креветки \(75–125 г\)/);
 assert.match(halfBatch, /120 °C \/ скорость 1/);
 assert.doesNotMatch(halfBatch, /\{\{/);
-const otherRecipe = homeRecipes.find((entry) => entry.id !== soup.id);
+const otherRecipe = homeRecipes.find((entry) => !entry.scaleStepQuantities);
 assert.equal(formatRecipeStep(otherRecipe.steps[0], otherRecipe, 2), otherRecipe.steps[0]);
+
+for (const recipe of homeRecipes.filter((entry) => entry.scaleStepQuantities)) {
+  for (const step of recipe.steps) {
+    assert.doesNotMatch(formatRecipeStep(step, recipe, recipe.servings), /\{\{/, recipe.id);
+  }
+}
 
 console.log('Validated ingredient scaling, invalid amounts, ranges, fractional shopping persistence, nutrition per 100 g and scaled cooking steps.');

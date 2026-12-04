@@ -10,7 +10,9 @@ import { RecipeModal } from './RecipeModal';
 import { recipes } from '@/data/recipes';
 
 const byId = new Map(currentMenuRecipes.map((recipe) => [recipe.id, recipe]));
-const extraRecipes = [...recipes.filter((recipe) => recipe.id === 'fodmap-extra-salmon-cream-soup'), ...currentMenuExtraRecipes, ...recipes.filter((recipe) => recipe.collection === 'home')];
+const homeRecipes = recipes.filter((recipe) => recipe.collection === 'home');
+const extraRecipes = [...recipes.filter((recipe) => recipe.id === 'fodmap-extra-salmon-cream-soup'), ...currentMenuExtraRecipes, ...homeRecipes.filter((recipe) => recipe.category !== 'Десерты')];
+const dessertRecipes = [...homeRecipes.filter((recipe) => recipe.category === 'Десерты'), ...currentMenuBonusRecipes];
 
 export function CurrentMenuPage() {
   const { basket, addRecipe } = useBasket();
@@ -84,11 +86,9 @@ export function CurrentMenuPage() {
         <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-3">{extraRecipes.map((recipe) => <RecipeCard key={recipe.id} recipe={recipe} onOpen={() => setSelectedRecipe(recipe)}/>)}</div>
       </section>
 
-      <section className="mt-14">
-        <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#15803d]">Отдельный лист с фото</p>
-        <h2 className="mt-2 text-3xl font-semibold tracking-tight text-gray-950">Дополнительные десерты</h2>
-        <p className="mt-3 max-w-2xl leading-7 text-gray-600">Эти рецепты пересчитаны на одного человека, но не добавляются в основное меню четырёх дней автоматически.</p>
-        <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-3">{currentMenuBonusRecipes.map((recipe) => <RecipeCard key={recipe.id} recipe={recipe} onOpen={() => setSelectedRecipe(recipe)}/>)}</div>
+      <section id="desserts" className="mt-14 scroll-mt-24">
+        <h2 className="text-3xl font-semibold tracking-tight text-gray-950">Десерты</h2>
+        <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-3">{dessertRecipes.map((recipe) => <RecipeCard key={recipe.id} recipe={recipe} onOpen={() => setSelectedRecipe(recipe)}/>)}</div>
       </section>
 
       <section className="mt-10 rounded-3xl border border-amber-200 bg-amber-50 p-5 text-sm leading-6 text-amber-950 sm:p-6">

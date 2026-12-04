@@ -8589,6 +8589,889 @@
   {
     "day": 0,
     "collection": "home",
+    "status": "testing",
+    "storage": "Быстро охладить в неглубоких ёмкостях и убрать в холодильник не позднее чем через 2 часа после приготовления. Использовать в течение 48 часов либо заморозить порциями. Разогреть один раз до горячего центра. Это добавленная памятка по хранению, а не срок из исходного рецепта.",
+    "substitutions": "В исходнике разрешён другой подсластитель. Если используете смесь со стевией, отмерьте её по инструкции на упаковке с учётом сладости, а не по весу эритритола.",
+    "tolerance": "Яблоки и подсластитель оценивайте по знакомой порции и индивидуальной переносимости.",
+    "batchNote": "Число порций используется для пересчёта закладки. При её изменении подберите размер формы или готовьте партиями.",
+    "id": "home-apple-charlotte",
+    "slug": "home-apple-charlotte",
+    "category": "Десерты",
+    "scaleStepQuantities": true,
+    "source": "Фотография рецепта, присланная пользователем.",
+    "title": "Шарлотка с яблоками",
+    "description": "Яблочная шарлотка на овсяной муке с корицей. Исходная закладка на 4 яйца, форма 20–22 см.",
+    "servings": 8,
+    "portions": "8 кусков",
+    "activeMinutes": 20,
+    "totalMinutes": 65,
+    "equipment": [
+      "Духовка",
+      "Форма 20–22 см",
+      "Миксер или венчик",
+      "Лопатка",
+      "Пергамент"
+    ],
+    "methods": [
+      "Духовка"
+    ],
+    "ingredients": [
+      {
+        "productId": "eggs",
+        "name": "Яйца",
+        "group": "Яйца",
+        "amount": 4,
+        "unit": "шт.",
+        "quantity": "4 шт.",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "apple",
+        "name": "Яблоки, вес после очистки",
+        "group": "Фрукты и ягоды",
+        "amount": 400,
+        "unit": "г",
+        "quantity": "400 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "gluten-free-oat-flour",
+        "name": "Безглютеновая овсяная мука",
+        "group": "Крупы и сухие продукты",
+        "amount": 100,
+        "unit": "г",
+        "quantity": "100 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "corn-starch",
+        "name": "Кукурузный крахмал",
+        "group": "Крупы и сухие продукты",
+        "amount": 20,
+        "unit": "г",
+        "quantity": "20 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "erythritol",
+        "name": "Эритритол",
+        "group": "Масла и приправы",
+        "amount": 70,
+        "unit": "г",
+        "quantity": "70 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "baking-powder",
+        "name": "Разрыхлитель",
+        "group": "Крупы и сухие продукты",
+        "amount": 5,
+        "unit": "г",
+        "quantity": "5 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "cinnamon",
+        "name": "Молотая корица",
+        "group": "Масла и приправы",
+        "amount": 1,
+        "unit": "ч. л.",
+        "quantity": "1 ч. л.",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "vanilla",
+        "name": "Ваниль, по желанию",
+        "group": "Масла и приправы",
+        "amount": 0.5,
+        "unit": "ч. л.",
+        "quantity": "0.5 ч. л.",
+        "minAmount": null,
+        "includeInShopping": false
+      },
+      {
+        "productId": "salt",
+        "name": "Соль",
+        "group": "Масла и приправы",
+        "amount": null,
+        "unit": null,
+        "quantity": "щепотка",
+        "minAmount": null,
+        "includeInShopping": true
+      }
+    ],
+    "steps": [
+      "Разогреть духовку до 175 °C, режим верх/низ. Застелить форму пергаментом. Очищенные яблоки ({{apple}}) нарезать тонкими ломтиками.",
+      "Взбивать яйца ({{eggs}}), эритритол ({{erythritol}}) и соль ({{salt}}) 3–4 минуты до светлой пены. По желанию вмешать ваниль ({{vanilla}}).",
+      "Смешать овсяную муку ({{gluten-free-oat-flour}}), кукурузный крахмал ({{corn-starch}}), разрыхлитель ({{baking-powder}}) и корицу ({{cinnamon}}). Ввести сухую смесь частями, поднимая тесто лопаткой снизу вверх.",
+      "Выложить в форму половину теста, распределить яблоки и слегка вдавить их. Накрыть оставшимся тестом и разровнять.",
+      "Выпекать на средней полке примерно 35–45 минут. Начиная с 35-й минуты, проверять тесто в центре деревянной шпажкой. Когда на ней перестанет оставаться сырое тесто, вынуть шарлотку и дать ей немного остыть в форме."
+    ],
+    "nutritionNote": "Калорийность на фотографии расходится между расчётом на пирог и расчётом на порцию. Для карточки нужен отдельный пересчёт."
+  },
+  {
+    "day": 0,
+    "collection": "home",
+    "status": "testing",
+    "storage": "Быстро охладить в неглубоких ёмкостях и убрать в холодильник не позднее чем через 2 часа после приготовления. Использовать в течение 48 часов либо заморозить порциями. Разогреть один раз до горячего центра. Это добавленная памятка по хранению, а не срок из исходного рецепта.",
+    "substitutions": "Подойдёт рисовое или другое нейтральное растительное масло. Для аромата можно добавить немного лимонной цедры, если она хорошо переносится.",
+    "tolerance": "Грушу и эритритол учитывайте с оглядкой на индивидуальную переносимость.",
+    "batchNote": "Число порций используется для пересчёта закладки. При её изменении подберите размер формы или готовьте партиями.",
+    "id": "home-pear-mini-muffins",
+    "slug": "home-pear-mini-muffins",
+    "category": "Десерты",
+    "scaleStepQuantities": true,
+    "source": "Фотография рецепта, присланная пользователем.",
+    "title": "Грушевые мини-кексы",
+    "description": "Небольшие кексы с кусочками груши, корицей, рисовой и овсяной мукой.",
+    "servings": 9,
+    "portions": "9 мини-кексов · около 40–45 г за штуку по исходнику",
+    "activeMinutes": 15,
+    "totalMinutes": 40,
+    "equipment": [
+      "Духовка",
+      "9 небольших формочек",
+      "Две миски",
+      "Венчик",
+      "Решётка"
+    ],
+    "methods": [
+      "Духовка"
+    ],
+    "ingredients": [
+      {
+        "productId": "pear",
+        "name": "Спелая груша, вес после очистки",
+        "group": "Фрукты и ягоды",
+        "amount": 150,
+        "unit": "г",
+        "quantity": "150 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "rice-flour",
+        "name": "Рисовая мука",
+        "group": "Крупы и сухие продукты",
+        "amount": 80,
+        "unit": "г",
+        "quantity": "80 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "gluten-free-oat-flour",
+        "name": "Безглютеновая овсяная мука",
+        "group": "Крупы и сухие продукты",
+        "amount": 40,
+        "unit": "г",
+        "quantity": "40 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "corn-starch",
+        "name": "Кукурузный крахмал",
+        "group": "Крупы и сухие продукты",
+        "amount": 20,
+        "unit": "г",
+        "quantity": "20 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "eggs",
+        "name": "Яйца",
+        "group": "Яйца",
+        "amount": 2,
+        "unit": "шт.",
+        "quantity": "2 шт.",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "neutral-oil",
+        "name": "Растительное масло без запаха",
+        "group": "Масла и приправы",
+        "amount": 40,
+        "unit": "г",
+        "quantity": "40 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "erythritol",
+        "name": "Эритритол",
+        "group": "Масла и приправы",
+        "amount": 40,
+        "unit": "г",
+        "quantity": "40 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "maple-syrup",
+        "name": "Кленовый сироп",
+        "group": "Крупы и сухие продукты",
+        "amount": 10,
+        "unit": "г",
+        "quantity": "10 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "baking-powder",
+        "name": "Разрыхлитель",
+        "group": "Крупы и сухие продукты",
+        "amount": 5,
+        "unit": "г",
+        "quantity": "5 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "cinnamon",
+        "name": "Молотая корица",
+        "group": "Масла и приправы",
+        "amount": 1,
+        "unit": "ч. л.",
+        "quantity": "1 ч. л.",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "vanilla",
+        "name": "Ваниль, по желанию",
+        "group": "Масла и приправы",
+        "amount": 0.5,
+        "unit": "ч. л.",
+        "quantity": "0.5 ч. л.",
+        "minAmount": null,
+        "includeInShopping": false
+      },
+      {
+        "productId": "salt",
+        "name": "Соль",
+        "group": "Масла и приправы",
+        "amount": null,
+        "unit": null,
+        "quantity": "щепотка",
+        "minAmount": null,
+        "includeInShopping": true
+      }
+    ],
+    "steps": [
+      "Разогреть духовку до 175 °C, режим верх/низ. Грушу ({{pear}}) нарезать очень мелкими кубиками. Для более мягкой текстуры можно потушить её 2–3 минуты с небольшим количеством воды и остудить.",
+      "Взбить яйца ({{eggs}}), эритритол ({{erythritol}}) и кленовый сироп ({{maple-syrup}}) до лёгкой пены. Вмешать масло ({{neutral-oil}}) и при желании ваниль ({{vanilla}}).",
+      "Смешать рисовую муку ({{rice-flour}}), овсяную муку ({{gluten-free-oat-flour}}), крахмал ({{corn-starch}}), разрыхлитель ({{baking-powder}}), корицу ({{cinnamon}}) и соль ({{salt}}). Соединить с жидкой смесью и вмешать грушу.",
+      "Заполнить формочки примерно на две трети. Выпекать 15–22 минуты в зависимости от размера. Проверить тесто в центре шпажкой. Готовые кексы остудить на решётке."
+    ],
+    "nutritionNote": "По фотографии на 1 кекс ≈ 110 ккал · Б 2,1 г · Ж 5,2 г · У 14,5 г. Это оценка из исходника."
+  },
+  {
+    "day": 0,
+    "collection": "home",
+    "status": "testing",
+    "storage": "Быстро охладить в неглубоких ёмкостях и убрать в холодильник не позднее чем через 2 часа после приготовления. Использовать в течение 48 часов либо заморозить порциями. Разогреть один раз до горячего центра. Это добавленная памятка по хранению, а не срок из исходного рецепта.",
+    "substitutions": "Вместо рубленого шоколада можно использовать шоколадные капли или пропустить посыпку.",
+    "tolerance": "Учитывайте порцию, спелость бананов и индивидуальную переносимость какао и шоколада.",
+    "batchNote": "Число порций используется для пересчёта закладки. При её изменении подберите размер формы или готовьте партиями.",
+    "id": "home-three-banana-oat-brownie",
+    "slug": "home-three-banana-oat-brownie",
+    "category": "Десерты",
+    "scaleStepQuantities": true,
+    "source": "Фотография рецепта, присланная пользователем.",
+    "title": "Шоколадный брауни на овсяной муке с тремя бананами",
+    "description": "Влажный брауни с какао и бананами, размятыми вилкой. Исходная закладка для формы 20 × 20 см.",
+    "servings": 9,
+    "portions": "9 кусков",
+    "activeMinutes": 15,
+    "totalMinutes": 45,
+    "equipment": [
+      "Духовка",
+      "Форма 20 × 20 см",
+      "Пергамент",
+      "Миски",
+      "Вилка",
+      "Лопатка"
+    ],
+    "methods": [
+      "Духовка"
+    ],
+    "ingredients": [
+      {
+        "productId": "ripe-banana",
+        "name": "Спелые бананы, вес без кожуры",
+        "group": "Фрукты и ягоды",
+        "amount": 330,
+        "unit": "г",
+        "quantity": "330 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "gluten-free-oat-flour",
+        "name": "Безглютеновая овсяная мука",
+        "group": "Крупы и сухие продукты",
+        "amount": 120,
+        "unit": "г",
+        "quantity": "120 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "cocoa",
+        "name": "Какао-порошок без сахара",
+        "group": "Крупы и сухие продукты",
+        "amount": 25,
+        "unit": "г",
+        "quantity": "25 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "maple-syrup",
+        "name": "Кленовый сироп",
+        "group": "Крупы и сухие продукты",
+        "amount": 40,
+        "unit": "г",
+        "quantity": "40 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "eggs",
+        "name": "Яйца",
+        "group": "Яйца",
+        "amount": 2,
+        "unit": "шт.",
+        "quantity": "2 шт.",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "neutral-oil",
+        "name": "Растительное масло без запаха",
+        "group": "Масла и приправы",
+        "amount": 30,
+        "unit": "г",
+        "quantity": "30 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "baking-powder",
+        "name": "Разрыхлитель",
+        "group": "Крупы и сухие продукты",
+        "amount": 5,
+        "unit": "г",
+        "quantity": "5 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "vanilla",
+        "name": "Ваниль, по желанию",
+        "group": "Масла и приправы",
+        "amount": 0.5,
+        "unit": "ч. л.",
+        "quantity": "0.5 ч. л.",
+        "minAmount": null,
+        "includeInShopping": false
+      },
+      {
+        "productId": "salt",
+        "name": "Соль",
+        "group": "Масла и приправы",
+        "amount": null,
+        "unit": null,
+        "quantity": "щепотка",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "chocolate",
+        "name": "Тёмный шоколад без лактозы, по желанию",
+        "group": "Крупы и сухие продукты",
+        "amount": 15,
+        "unit": "г",
+        "quantity": "10–15 г",
+        "minAmount": 10,
+        "includeInShopping": false
+      }
+    ],
+    "steps": [
+      "Разогреть духовку до 175 °C и застелить форму пергаментом. Спелые, но не переспелые бананы ({{ripe-banana}}) размять вилкой в густое пюре.",
+      "Слегка взбить яйца ({{eggs}}) с кленовым сиропом ({{maple-syrup}}) и ванилью ({{vanilla}}, по желанию). Вмешать банановое пюре и масло ({{neutral-oil}}).",
+      "Отдельно смешать овсяную муку ({{gluten-free-oat-flour}}), какао ({{cocoa}}), разрыхлитель ({{baking-powder}}) и соль ({{salt}}). Соединить сухую и жидкую смеси лопаткой.",
+      "Разровнять тесто в форме. По желанию посыпать рубленым шоколадом ({{chocolate}}). Выпекать 25–30 минут. На шпажке из центра могут остаться влажные крошки. Дать остыть перед нарезкой."
+    ],
+    "nutritionNote": "Итог из фотографии требует проверки по фактическим продуктам. Для расчёта на 100 г дополнительно нужен вес готового брауни."
+  },
+  {
+    "day": 0,
+    "collection": "home",
+    "status": "testing",
+    "storage": "Быстро охладить в неглубоких ёмкостях и убрать в холодильник не позднее чем через 2 часа после приготовления. Использовать в течение 48 часов либо заморозить порциями. Разогреть один раз до горячего центра. Это добавленная памятка по хранению, а не срок из исходного рецепта.",
+    "substitutions": "Сахар и ваниль можно опустить. Для подачи подойдут знакомые ягоды или безлактозный йогурт.",
+    "tolerance": "Домашний рецепт. Ориентируйтесь на знакомые продукты и индивидуальную переносимость.",
+    "batchNote": "Число порций используется для пересчёта закладки. При её изменении подберите размер формы или готовьте партиями.",
+    "id": "home-lactose-free-kefir-pancakes",
+    "slug": "home-lactose-free-kefir-pancakes",
+    "category": "Десерты",
+    "scaleStepQuantities": true,
+    "source": "Фотография рецепта, присланная пользователем.",
+    "title": "Оладьи на безлактозном кефире",
+    "description": "Небольшие оладьи из рисовой муки. Базовая закладка на 250 мл кефира.",
+    "servings": 12,
+    "portions": "Около 12 оладий",
+    "activeMinutes": 20,
+    "totalMinutes": 30,
+    "equipment": [
+      "Миска",
+      "Венчик",
+      "Сковорода",
+      "Лопатка"
+    ],
+    "methods": [
+      "Сковорода",
+      "До 30 минут"
+    ],
+    "ingredients": [
+      {
+        "productId": "lactose-free-kefir",
+        "name": "Безлактозный кефир",
+        "group": "Молочные и безлактозные продукты",
+        "amount": 250,
+        "unit": "мл",
+        "quantity": "250 мл",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "eggs",
+        "name": "Яйца",
+        "group": "Яйца",
+        "amount": 1,
+        "unit": "шт.",
+        "quantity": "1 шт.",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "rice-flour",
+        "name": "Рисовая мука",
+        "group": "Крупы и сухие продукты",
+        "amount": 120,
+        "unit": "г",
+        "quantity": "120 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "sugar",
+        "name": "Сахар, по желанию",
+        "group": "Крупы и сухие продукты",
+        "amount": 1,
+        "unit": "ст. л.",
+        "quantity": "1 ст. л.",
+        "minAmount": null,
+        "includeInShopping": false
+      },
+      {
+        "productId": "baking-powder",
+        "name": "Разрыхлитель, ровная ложка",
+        "group": "Крупы и сухие продукты",
+        "amount": 1,
+        "unit": "ч. л.",
+        "quantity": "1 ч. л.",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "salt",
+        "name": "Соль",
+        "group": "Масла и приправы",
+        "amount": null,
+        "unit": null,
+        "quantity": "щепотка",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "neutral-oil",
+        "name": "Растительное масло для теста",
+        "group": "Масла и приправы",
+        "amount": 1,
+        "unit": "ст. л.",
+        "quantity": "1 ст. л.",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "neutral-oil-for-pan",
+        "name": "Растительное масло для сковороды",
+        "group": "Масла и приправы",
+        "amount": null,
+        "unit": null,
+        "quantity": "немного",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "vanilla",
+        "name": "Ваниль, по желанию",
+        "group": "Масла и приправы",
+        "amount": null,
+        "unit": null,
+        "quantity": "по вкусу",
+        "minAmount": null,
+        "includeInShopping": false
+      }
+    ],
+    "steps": [
+      "Венчиком смешать кефир ({{lactose-free-kefir}}), яйцо ({{eggs}}), соль ({{salt}}) и по желанию сахар ({{sugar}}) и ваниль ({{vanilla}}).",
+      "Добавить рисовую муку ({{rice-flour}}) и разрыхлитель ({{baking-powder}}). Перемешать до густого однородного теста и дать постоять 5–10 минут.",
+      "Вмешать масло ({{neutral-oil}}). Нагреть сковороду на среднем огне и смазать маслом ({{neutral-oil-for-pan}}).",
+      "Выкладывать тесто столовой ложкой. Жарить 2–3 минуты с каждой стороны, до золотистого цвета и готовой середины. При слишком густом тесте влить ещё немного кефира."
+    ],
+    "nutritionNote": "По фотографии на 100 г ≈ 165 ккал · Б 5,3 г · Ж 5,7 г · У 22,3 г. Это оценка из исходника."
+  },
+  {
+    "day": 0,
+    "collection": "home",
+    "status": "testing",
+    "storage": "Охладить и убрать в закрытом контейнере в холодильник в течение двух часов, использовать в течение двух дней. Для заморозки проложить блины пергаментом. Разморозить в холодильнике и прогреть на сковороде.",
+    "substitutions": "Густое тесто разбавить небольшим количеством воды или молока. В слишком жидкое можно подмешать немного рисовой муки.",
+    "tolerance": "Домашний рецепт. Ориентируйтесь на знакомые продукты и индивидуальную переносимость.",
+    "batchNote": "Число порций используется для пересчёта закладки. При её изменении подберите размер формы или готовьте партиями.",
+    "id": "home-lactose-free-rice-crepes",
+    "slug": "home-lactose-free-rice-crepes",
+    "category": "Десерты",
+    "scaleStepQuantities": true,
+    "source": "Фотография рецепта, присланная пользователем.",
+    "title": "Блины на безлактозном молоке",
+    "description": "Тонкие рисовые блины на 400 мл молока в базовой закладке. Начинка по вкусу.",
+    "servings": 17,
+    "portions": "Около 16–18 блинов · расчёт на 17 штук",
+    "activeMinutes": 35,
+    "totalMinutes": 50,
+    "equipment": [
+      "Миска",
+      "Венчик",
+      "Половник",
+      "Сковорода",
+      "Лопатка"
+    ],
+    "methods": [
+      "Сковорода"
+    ],
+    "ingredients": [
+      {
+        "productId": "lactose-free-milk",
+        "name": "Безлактозное молоко",
+        "group": "Молочные и безлактозные продукты",
+        "amount": 400,
+        "unit": "мл",
+        "quantity": "400 мл",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "eggs",
+        "name": "Яйца",
+        "group": "Яйца",
+        "amount": 2,
+        "unit": "шт.",
+        "quantity": "2 шт.",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "rice-flour",
+        "name": "Рисовая мука",
+        "group": "Крупы и сухие продукты",
+        "amount": 160,
+        "unit": "г",
+        "quantity": "160 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "corn-starch",
+        "name": "Кукурузный крахмал",
+        "group": "Крупы и сухие продукты",
+        "amount": 10,
+        "unit": "г",
+        "quantity": "10 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "sugar",
+        "name": "Сахар, по желанию",
+        "group": "Крупы и сухие продукты",
+        "amount": 1,
+        "unit": "ст. л.",
+        "quantity": "1 ст. л.",
+        "minAmount": null,
+        "includeInShopping": false
+      },
+      {
+        "productId": "neutral-oil",
+        "name": "Растительное масло для теста",
+        "group": "Масла и приправы",
+        "amount": 2,
+        "unit": "ст. л.",
+        "quantity": "2 ст. л.",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "neutral-oil-for-pan",
+        "name": "Растительное масло для сковороды",
+        "group": "Масла и приправы",
+        "amount": null,
+        "unit": null,
+        "quantity": "немного",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "salt",
+        "name": "Соль",
+        "group": "Масла и приправы",
+        "amount": null,
+        "unit": null,
+        "quantity": "щепотка",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "vanilla",
+        "name": "Ваниль, по желанию",
+        "group": "Масла и приправы",
+        "amount": null,
+        "unit": null,
+        "quantity": "по вкусу",
+        "minAmount": null,
+        "includeInShopping": false
+      }
+    ],
+    "steps": [
+      "Взбить яйца ({{eggs}}) с солью ({{salt}}), а для сладких блинов по желанию добавить сахар ({{sugar}}) и ваниль ({{vanilla}}). Влить молоко ({{lactose-free-milk}}).",
+      "Всыпать рисовую муку ({{rice-flour}}) и крахмал ({{corn-starch}}), размешать венчиком до исчезновения комочков. Вмешать масло ({{neutral-oil}}) и дать тесту постоять 10–15 минут.",
+      "Нагреть сковороду на среднем огне и смазать маслом ({{neutral-oil-for-pan}}). Половником налить немного теста и распределить тонким слоем.",
+      "Жарить примерно 1–1,5 минуты до золотистого края. Перевернуть и жарить ещё 20–30 секунд. Повторить с оставшимся тестом, перемешивая его по мере необходимости."
+    ],
+    "nutritionNote": "По фотографии на 100 г ≈ 144 ккал · Б 4 г · Ж 5,2 г · У 20,2 г. Это оценка из исходника."
+  },
+  {
+    "day": 0,
+    "collection": "home",
+    "status": "testing",
+    "storage": "Для самой нежной текстуры подать после короткого отдыха. Остатки охладить и убрать в холодильник в течение двух часов, использовать в течение двух дней.",
+    "substitutions": "Вместо TM6 можно пробить массу погружным блендером.",
+    "tolerance": "Домашний рецепт. Ориентируйтесь на знакомые продукты и индивидуальную переносимость.",
+    "batchNote": "Число порций используется для пересчёта закладки. При её изменении подберите размер формы или готовьте партиями.",
+    "id": "home-vanilla-curd-souffle",
+    "slug": "home-vanilla-curd-souffle",
+    "category": "Десерты",
+    "scaleStepQuantities": true,
+    "source": "Фотография рецепта, присланная пользователем.",
+    "title": "Творожное суфле с ванилью",
+    "description": "Суфле из безлактозного творога 5% с греческим йогуртом. Адаптация для TM6 и духовки с водяной баней.",
+    "servings": 4,
+    "portions": "4 небольшие формочки · ориентир для пересчёта",
+    "activeMinutes": 10,
+    "totalMinutes": 50,
+    "equipment": [
+      "Чаша TM6",
+      "Лопатка",
+      "Жаропрочные формочки",
+      "Глубокая форма",
+      "Духовка"
+    ],
+    "methods": [
+      "Thermomix",
+      "Духовка"
+    ],
+    "ingredients": [
+      {
+        "productId": "lactose-free-curd",
+        "name": "Безлактозный творог 5%",
+        "group": "Молочные и безлактозные продукты",
+        "amount": 350,
+        "unit": "г",
+        "quantity": "350 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "eggs",
+        "name": "Яйца",
+        "group": "Яйца",
+        "amount": 2,
+        "unit": "шт.",
+        "quantity": "2 шт.",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "egg-whites",
+        "name": "Яичные белки",
+        "group": "Яйца",
+        "amount": 2,
+        "unit": "шт.",
+        "quantity": "2 шт.",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "lactose-free-greek-yogurt",
+        "name": "Безлактозный греческий йогурт",
+        "group": "Молочные и безлактозные продукты",
+        "amount": 50,
+        "unit": "г",
+        "quantity": "50 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "vanilla",
+        "name": "Натуральная ваниль",
+        "group": "Масла и приправы",
+        "amount": null,
+        "unit": null,
+        "quantity": "по вкусу",
+        "minAmount": null,
+        "includeInShopping": true
+      }
+    ],
+    "steps": [
+      "Разогреть духовку до 160 °C, режим верх/низ. Подготовить жаропрочные формочки и глубокую форму для водяной бани.",
+      "В чаше TM6 соединить творог ({{lactose-free-curd}}), яйца ({{eggs}}), белки ({{egg-whites}}), йогурт ({{lactose-free-greek-yogurt}}) и ваниль ({{vanilla}}). Смешать до гладкости 30 секунд / скорость 5. Без нагрева / обычное вращение; мерный стаканчик установлен. Соскрести со стенок. При необходимости повторить 10 секунд на тех же настройках.",
+      "Наполнить формочки примерно на три четверти и поставить в глубокую форму. Налить в неё горячую воду примерно до половины высоты формочек. Выпекать на средней полке, начиная проверку с 25-й минуты. Обычно понадобится около 25–35 минут, в зависимости от формы.",
+      "Когда центр схватится и достигнет 71 °C, вынуть формочки из воды. Оставить суфле в формочках ещё на 5 минут."
+    ],
+    "nutritionNote": "На фотографии КБЖУ не указаны. Четыре порции и время для духовки — ориентиры для адаптированной версии."
+  },
+  {
+    "day": 0,
+    "collection": "home",
+    "status": "testing",
+    "storage": "Быстро охладить в неглубоких ёмкостях и убрать в холодильник не позднее чем через 2 часа после приготовления. Использовать в течение 48 часов либо заморозить порциями. Разогреть один раз до горячего центра. Это добавленная памятка по хранению, а не срок из исходного рецепта.",
+    "substitutions": "Тесто можно смешать погружным блендером. Для подачи подойдут безлактозный йогурт и знакомые ягоды.",
+    "tolerance": "Домашний рецепт. Ориентируйтесь на знакомые продукты и индивидуальную переносимость.",
+    "batchNote": "Число порций используется для пересчёта закладки. При её изменении подберите размер формы или готовьте партиями.",
+    "id": "home-curd-waffles",
+    "slug": "home-curd-waffles",
+    "category": "Десерты",
+    "scaleStepQuantities": true,
+    "source": "Фотография рецепта, присланная пользователем.",
+    "title": "Творожные вафли",
+    "description": "Мягкие вафли с рисовой мукой и ванилью. Тесто можно смешать в TM6, выпечка в вафельнице.",
+    "servings": 6,
+    "portions": "Около 5–6 небольших вафель · расчёт на 6 штук",
+    "activeMinutes": 10,
+    "totalMinutes": 30,
+    "equipment": [
+      "Чаша TM6 или блендер",
+      "Вафельница",
+      "Лопатка"
+    ],
+    "methods": [
+      "Thermomix",
+      "Вафельница"
+    ],
+    "ingredients": [
+      {
+        "productId": "lactose-free-curd",
+        "name": "Безлактозный творог",
+        "group": "Молочные и безлактозные продукты",
+        "amount": 260,
+        "unit": "г",
+        "quantity": "260 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "eggs",
+        "name": "Яйца",
+        "group": "Яйца",
+        "amount": 2,
+        "unit": "шт.",
+        "quantity": "2 шт.",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "rice-flour",
+        "name": "Рисовая мука",
+        "group": "Крупы и сухие продукты",
+        "amount": 43,
+        "unit": "г",
+        "quantity": "43 г",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "lactose-free-milk",
+        "name": "Безлактозное молоко",
+        "group": "Молочные и безлактозные продукты",
+        "amount": 60,
+        "unit": "мл",
+        "quantity": "50–60 мл",
+        "minAmount": 50,
+        "includeInShopping": true
+      },
+      {
+        "productId": "vanilla",
+        "name": "Ваниль",
+        "group": "Масла и приправы",
+        "amount": null,
+        "unit": null,
+        "quantity": "по вкусу",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "olive-oil",
+        "name": "Оливковое масло для теста",
+        "group": "Масла и приправы",
+        "amount": 1,
+        "unit": "ч. л.",
+        "quantity": "1 ч. л.",
+        "minAmount": null,
+        "includeInShopping": true
+      },
+      {
+        "productId": "neutral-oil-for-pan",
+        "name": "Масло для панелей вафельницы",
+        "group": "Масла и приправы",
+        "amount": null,
+        "unit": null,
+        "quantity": "при необходимости",
+        "minAmount": null,
+        "includeInShopping": false
+      }
+    ],
+    "steps": [
+      "В чаше TM6 смешать творог ({{lactose-free-curd}}), яйца ({{eggs}}) и молоко ({{lactose-free-milk}}) 25 секунд / скорость 5. Без нагрева / обычное вращение; мерный стаканчик установлен. Соскрести со стенок. Начать с нижней границы количества молока и добавить остальное, если смесь слишком густая.",
+      "Добавить рисовую муку ({{rice-flour}}), ваниль ({{vanilla}}) и оливковое масло ({{olive-oil}}). Перемешать 10 секунд / скорость 4. Без нагрева / обычное вращение; мерный стаканчик установлен. Соскрести со стенок. Оставить тесто на 3–5 минут.",
+      "Разогреть вафельницу. При необходимости смазать панели маслом ({{neutral-oil-for-pan}}). Выпекать порциями 4–6 минут до золотистого цвета. Время зависит от вафельницы."
+    ]
+  },
+  {
+    "day": 0,
+    "collection": "home",
     "status": "approved",
     "storage": "Быстро охладить в неглубоких ёмкостях и убрать в холодильник не позднее чем через 2 часа после приготовления. Использовать в течение 48 часов либо заморозить порциями. Разогреть один раз до горячего центра. Это добавленная памятка по хранению, а не срок из исходного рецепта.",
     "substitutions": "В базовой закладке можно собрать три вида рыбы в любых удобных пропорциях. Дорада с головой даёт основу для бульона, лосось подходит вместо форели. Вариант только с филе лосося описан в разделе приготовления.",

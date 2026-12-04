@@ -36,6 +36,7 @@ const methodOptions: CookingMethod[] = [
   'Varoma',
   'Духовка',
   'Сковорода',
+  'Вафельница',
   'Плита',
   'Без нагрева',
 ];
