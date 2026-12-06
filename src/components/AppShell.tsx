@@ -20,6 +20,7 @@ const mobileNavigation = navigation.filter((item) => item.href !== '/food-table'
 function NavigationShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const { basket } = useBasket();
+  const isDietitianPage = pathname === '/dietitians' || pathname.startsWith('/dietitians/');
 
   return (
     <div className="min-h-screen pb-24 xl:pb-0">
@@ -30,11 +31,11 @@ function NavigationShell({ children }: { children: React.ReactNode }) {
             <span className="hidden h-5 w-px bg-gray-300 sm:inline" aria-hidden="true" />
             <span className="hidden text-sm font-semibold text-[#15803d] sm:inline">рецепты</span>
           </Link>
-          <div className="flex items-center gap-1 xl:hidden"><Link href="/dietitians" className={`inline-flex min-h-11 items-center gap-1 rounded-xl px-2 text-sm font-semibold ${pathname === '/dietitians' ? 'bg-gray-950 text-white' : 'text-[#15803d] bg-green-50'}`}><Users size={17} />Диетологи</Link>
+          <div className="flex items-center gap-1 xl:hidden"><Link href="/dietitians" className={`inline-flex min-h-11 items-center gap-1 rounded-xl px-2 text-sm font-semibold ${isDietitianPage ? 'bg-gray-950 text-white' : 'text-[#15803d] bg-green-50'}`}><Users size={17} />Диетологи</Link>
           <Link href="/food-table" className={`inline-flex min-h-11 items-center gap-2 rounded-xl px-3 text-sm font-semibold xl:hidden ${pathname === '/food-table' ? 'bg-gray-950 text-white' : 'bg-green-50 text-[#15803d]'}`}><TableProperties size={18} />Таблица</Link></div>
           <nav className="hidden items-center gap-2 xl:flex" aria-label="Основная навигация">
             {navigation.map((item) => {
-              const active = item.href === '/' ? pathname === '/' || pathname.startsWith('/recipes/') : pathname === item.href;
+              const active = item.href === '/' ? pathname === '/' || pathname.startsWith('/recipes/') : item.href === '/dietitians' ? isDietitianPage : pathname === item.href;
               const Icon = item.icon;
               return (
                 <Link

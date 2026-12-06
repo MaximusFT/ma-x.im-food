@@ -15730,5 +15730,2868 @@
     "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
     "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
     "source": "photo_7_2026-11-27_20-18-35.jpg — день 10, ужин."
+  },
+  {
+    "id": "dietitian-day-11-breakfast",
+    "slug": "dietitian-day-11-breakfast",
+    "title": "Несладкая овсянка с яйцами, фетой и авокадо",
+    "description": "Завтрак из дня 11 присланного меню.",
+    "category": "Завтраки",
+    "day": 11,
+    "meal": "Завтрак",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "oats",
+        "name": "Овсяная крупа",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 100,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "100 г"
+      },
+      {
+        "productId": "porridge-water",
+        "name": "Вода для каши (ориентир)",
+        "group": "Овощи и зелень",
+        "includeInShopping": false,
+        "amount": 360,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "360 г"
+      },
+      {
+        "productId": "eggs",
+        "name": "Яйца куриные",
+        "group": "Яйца",
+        "includeInShopping": true,
+        "amount": 4,
+        "minAmount": null,
+        "unit": "шт.",
+        "quantity": "4 шт."
+      },
+      {
+        "productId": "feta",
+        "name": "Фета",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 60,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "60 г"
+      },
+      {
+        "productId": "avocado",
+        "name": "Авокадо",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 80,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "80 г"
+      },
+      {
+        "productId": "tomato",
+        "name": "Помидор",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 300,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "300 г"
+      },
+      {
+        "productId": "spinach",
+        "name": "Шпинат — или брокколи в 3 раза больше (вариант из фото)",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 100,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "100 г"
+      }
+    ],
+    "steps": [
+      "В чашу TM6 влейте воду ({{porridge-water}}), всыпьте овсяные хлопья ({{oats}}). Готовьте 12 минут / 90 °C / обратное вращение / скорость 1. Мерный стаканчик установлен. Если хлопья ещё жёсткие, продолжите 2–3 минуты в том же режиме. Большую закладку делите на партии в пределах отметки MAX 2,2 л.",
+      "Приправьте кашу щепоткой соли.",
+      "Залейте яйца ({{eggs}}) прохладной водой, доведите до кипения и варите 9–10 минут, до плотного белка и желтка. Охладите и очистите.",
+      "Нарежьте авокадо ({{avocado}}) и помидоры ({{tomato}}), промойте шпинат ({{spinach}}), раскрошите фету ({{feta}}). Подайте всё с кашей и яйцами."
+    ],
+    "methods": [
+      "Thermomix",
+      "Плита"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Чаша TM6",
+      "Лопатка",
+      "Кастрюля"
+    ],
+    "activeMinutes": 10,
+    "totalMinutes": 25,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 1021.4,
+      "protein": 53.92,
+      "fat": 51.98,
+      "carbs": 74.96
+    },
+    "estimatedYieldGrams": 1170,
+    "nutrition": {
+      "kcal": 510.7,
+      "protein": 26.96,
+      "fat": 25.99,
+      "carbs": 37.48
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 50 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены. Овсянка из списка принята за сухие хлопья. Вода для каши — рабочий ориентир.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Используйте продукты из списка и ориентиры в шагах.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_6_2026-12-06_19-46-22.jpg — день 11, завтрак."
+  },
+  {
+    "id": "dietitian-day-11-lunch",
+    "slug": "dietitian-day-11-lunch",
+    "title": "Боул с индейкой, рисом и овощами",
+    "description": "Обед из дня 11 присланного меню.",
+    "category": "Обеды",
+    "day": 11,
+    "meal": "Обед",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "turkey",
+        "name": "Филе индейки",
+        "group": "Мясо и птица",
+        "includeInShopping": true,
+        "amount": 300,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "300 г"
+      },
+      {
+        "productId": "rice",
+        "name": "Рис",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 110,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "110 г"
+      },
+      {
+        "productId": "avocado",
+        "name": "Авокадо",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 80,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "80 г"
+      },
+      {
+        "productId": "cucumber",
+        "name": "Огурец",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "carrot",
+        "name": "Морковь",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 140,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "140 г"
+      },
+      {
+        "productId": "soy-sauce",
+        "name": "Соевый соус",
+        "group": "Масла и приправы",
+        "includeInShopping": true,
+        "amount": 20,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "20 г"
+      },
+      {
+        "productId": "sesame",
+        "name": "Кунжут",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 10,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "10 г"
+      }
+    ],
+    "steps": [
+      "Отмерьте рис ({{rice}}) в сухом виде. Сварите в кастрюле по пропорциям и времени на упаковке.",
+      "Приправьте филе ({{turkey}}) и запекайте при 190 °C примерно 20–30 минут по толщине. Проверьте термометром: в центре должно быть не менее 74 °C. Дайте мясу постоять несколько минут, затем нарежьте.",
+      "Нарежьте авокадо ({{avocado}}) и огурец ({{cucumber}}), натрите морковь ({{carrot}}). Разложите по мискам рис, индейку и овощи. Добавьте соевый соус ({{soy-sauce}}) и кунжут ({{sesame}})."
+    ],
+    "methods": [
+      "Духовка",
+      "Плита"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Духовка",
+      "Форма или противень",
+      "Кастрюля",
+      "Кухонный термометр"
+    ],
+    "activeMinutes": 15,
+    "totalMinutes": 40,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 1021.3,
+      "protein": 86.46,
+      "fat": 23.200000000000003,
+      "carbs": 104.62
+    },
+    "estimatedYieldGrams": 980,
+    "nutrition": {
+      "kcal": 510.65,
+      "protein": 43.23,
+      "fat": 11.600000000000001,
+      "carbs": 52.31
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 50 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Используйте продукты из списка и ориентиры в шагах.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Рис охладите в течение часа, уберите в холодильник и используйте за 24 часа. Разогревайте один раз до горячего центра. Салат и заправку держите отдельно.",
+    "source": "photo_6_2026-12-06_19-46-22.jpg — день 11, обед."
+  },
+  {
+    "id": "dietitian-day-11-dinner",
+    "slug": "dietitian-day-11-dinner",
+    "title": "Запечённый хек с картофельным пюре и салатом с фетой",
+    "description": "Ужин из дня 11 присланного меню.",
+    "category": "Ужины",
+    "day": 11,
+    "meal": "Ужин",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "hake",
+        "name": "Филе хека",
+        "group": "Рыба",
+        "includeInShopping": true,
+        "amount": 360,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "360 г"
+      },
+      {
+        "productId": "potato",
+        "name": "Картофель",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 360,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "360 г"
+      },
+      {
+        "productId": "butter",
+        "name": "Масло сливочное",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 10,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "10 г"
+      },
+      {
+        "productId": "cucumber",
+        "name": "Огурец",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "tomato",
+        "name": "Помидор",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "feta",
+        "name": "Фета",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 60,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "60 г"
+      },
+      {
+        "productId": "olive-oil",
+        "name": "Оливковое масло",
+        "group": "Масла и приправы",
+        "includeInShopping": true,
+        "amount": 2,
+        "minAmount": null,
+        "unit": "ч. л.",
+        "quantity": "2 ч. л."
+      },
+      {
+        "productId": "lemon-juice",
+        "name": "Лимонный сок",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": null,
+        "minAmount": null,
+        "unit": null,
+        "quantity": "по вкусу"
+      }
+    ],
+    "steps": [
+      "Удалите кости из филе хека ({{hake}}), приправьте и добавьте лимонный сок ({{lemon-juice}}). Запекайте при 185 °C примерно 12–20 минут. Ориентир готовности рыбы — 63 °C в самой толстой части.",
+      "Очистите картофель ({{potato}}), нарежьте и варите 15–20 минут до мягкости. Слейте воду и разомните со сливочным маслом ({{butter}}).",
+      "Нарежьте огурец ({{cucumber}}) и помидор ({{tomato}}), добавьте фету ({{feta}}) и оливковое масло ({{olive-oil}}). Подайте салат с рыбой и пюре."
+    ],
+    "methods": [
+      "Духовка",
+      "Плита"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Духовка",
+      "Форма или противень",
+      "Кастрюля",
+      "Кухонный термометр"
+    ],
+    "activeMinutes": 15,
+    "totalMinutes": 40,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 966.9999999999999,
+      "protein": 80.89,
+      "fat": 38.86,
+      "carbs": 71.02
+    },
+    "estimatedYieldGrams": 1150,
+    "nutrition": {
+      "kcal": 483.49999999999994,
+      "protein": 40.445,
+      "fat": 19.43,
+      "carbs": 35.51
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 50 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены. КБЖУ и покупки рассчитаны для хека. В исходнике также указана дорада.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Вместо хека можно взять филе дорады в том же весе и запечь до готовности.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_6_2026-12-06_19-46-22.jpg — день 11, ужин."
+  },
+  {
+    "id": "dietitian-day-12-breakfast",
+    "slug": "dietitian-day-12-breakfast",
+    "title": "Омлет с твёрдым сыром, тостом и авокадо",
+    "description": "Завтрак из дня 12 присланного меню.",
+    "category": "Завтраки",
+    "day": 12,
+    "meal": "Завтрак",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "eggs",
+        "name": "Яйца куриные",
+        "group": "Яйца",
+        "includeInShopping": true,
+        "amount": 4,
+        "minAmount": null,
+        "unit": "шт.",
+        "quantity": "4 шт."
+      },
+      {
+        "productId": "milk-2.5",
+        "name": "Молоко 2,5%",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 80,
+        "minAmount": null,
+        "unit": "мл",
+        "quantity": "80 мл"
+      },
+      {
+        "productId": "avocado",
+        "name": "Авокадо",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 80,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "80 г"
+      },
+      {
+        "productId": "wholegrain-bread",
+        "name": "Хлеб цельнозерновой",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 120,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "120 г"
+      },
+      {
+        "productId": "tomato",
+        "name": "Помидор",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 300,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "300 г"
+      },
+      {
+        "productId": "hard-cheese",
+        "name": "Сыр твёрдый",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 50,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "50 г"
+      },
+      {
+        "productId": "herbs",
+        "name": "Свежая зелень",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": null,
+        "minAmount": null,
+        "unit": null,
+        "quantity": "по вкусу"
+      }
+    ],
+    "steps": [
+      "Взбейте вилкой яйца ({{eggs}}) с молоком ({{milk-2.5}}). Вылейте смесь на разогретую антипригарную сковороду. Готовьте под крышкой на умеренно слабом огне.",
+      "Когда верх начнёт схватываться, добавьте тёртый сыр ({{hard-cheese}}). Доведите до полностью схватившейся середины.",
+      "Подсушите цельнозерновой хлеб ({{wholegrain-bread}}) в тостере или на сухой сковороде.",
+      "Подайте с авокадо ({{avocado}}), помидорами ({{tomato}}) и зеленью ({{herbs}})."
+    ],
+    "methods": [
+      "Сковорода"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Антипригарная сковорода",
+      "Лопатка"
+    ],
+    "activeMinutes": 10,
+    "totalMinutes": 18,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 987.848,
+      "protein": 55.107200000000006,
+      "fat": 52.16,
+      "carbs": 67.0728
+    },
+    "estimatedYieldGrams": 830,
+    "nutrition": {
+      "kcal": 493.924,
+      "protein": 27.553600000000003,
+      "fat": 26.08,
+      "carbs": 33.5364
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 50 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Используйте продукты из списка и ориентиры в шагах.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_4_2026-12-06_19-46-22.jpg — день 12, завтрак."
+  },
+  {
+    "id": "dietitian-day-12-lunch",
+    "slug": "dietitian-day-12-lunch",
+    "title": "Паста с курицей, сливками, шпинатом и черри",
+    "description": "Обед из дня 12 присланного меню.",
+    "category": "Обеды",
+    "day": 12,
+    "meal": "Обед",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "pasta",
+        "name": "Макароны",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 130,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "130 г"
+      },
+      {
+        "productId": "chicken",
+        "name": "Филе куриное",
+        "group": "Мясо и птица",
+        "includeInShopping": true,
+        "amount": 260,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "260 г"
+      },
+      {
+        "productId": "cream-10",
+        "name": "Сливки 10%",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 100,
+        "minAmount": null,
+        "unit": "мл",
+        "quantity": "100 мл"
+      },
+      {
+        "productId": "parmesan",
+        "name": "Пармезан",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 20,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "20 г"
+      },
+      {
+        "productId": "spinach",
+        "name": "Шпинат — или брокколи в 3 раза больше (вариант из фото)",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 100,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "100 г"
+      },
+      {
+        "productId": "cherry-tomatoes",
+        "name": "Помидоры черри",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "olive-oil",
+        "name": "Оливковое масло",
+        "group": "Масла и приправы",
+        "includeInShopping": true,
+        "amount": 10,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "10 г"
+      }
+    ],
+    "steps": [
+      "Отмерьте пасту ({{pasta}}) в сухом виде. Сварите в кастрюле по пропорциям и времени на упаковке.",
+      "Нарежьте куриное филе ({{chicken}}) небольшими кусочками. Готовьте на оливковом масле ({{olive-oil}}) до готовности. Проверьте термометром: в центре должно быть не менее 74 °C.",
+      "Влейте сливки ({{cream-10}}), добавьте шпинат ({{spinach}}) и половинки черри ({{cherry-tomatoes}}). Прогрейте 2–3 минуты на слабом огне.",
+      "Смешайте с пастой, посыпьте пармезаном ({{parmesan}}) и подайте."
+    ],
+    "methods": [
+      "Плита",
+      "Сковорода"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Кастрюля",
+      "Антипригарная сковорода",
+      "Лопатка",
+      "Кухонный термометр"
+    ],
+    "activeMinutes": 15,
+    "totalMinutes": 30,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 1124.77,
+      "protein": 89.49,
+      "fat": 36.26,
+      "carbs": 102.72000000000001
+    },
+    "estimatedYieldGrams": 940,
+    "nutrition": {
+      "kcal": 562.385,
+      "protein": 44.745,
+      "fat": 18.13,
+      "carbs": 51.36000000000001
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 50 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Используйте продукты из списка и ориентиры в шагах.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_4_2026-12-06_19-46-22.jpg — день 12, обед."
+  },
+  {
+    "id": "dietitian-day-12-dinner",
+    "slug": "dietitian-day-12-dinner",
+    "title": "Салат с тунцом и яйцом с печёным картофелем",
+    "description": "Ужин из дня 12 присланного меню.",
+    "category": "Ужины",
+    "day": 12,
+    "meal": "Ужин",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "tuna",
+        "name": "Тунец в собственном соку",
+        "group": "Рыба",
+        "includeInShopping": true,
+        "amount": 240,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "240 г"
+      },
+      {
+        "productId": "potato",
+        "name": "Картофель",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 400,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "400 г"
+      },
+      {
+        "productId": "eggs",
+        "name": "Яйца куриные",
+        "group": "Яйца",
+        "includeInShopping": true,
+        "amount": 2,
+        "minAmount": null,
+        "unit": "шт.",
+        "quantity": "2 шт."
+      },
+      {
+        "productId": "cucumber",
+        "name": "Огурец",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "tomato",
+        "name": "Помидор",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "greek-yogurt",
+        "name": "Греческий йогурт",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 100,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "100 г"
+      },
+      {
+        "productId": "mustard",
+        "name": "Горчица",
+        "group": "Масла и приправы",
+        "includeInShopping": true,
+        "amount": 10,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "10 г"
+      }
+    ],
+    "steps": [
+      "Нарежьте картофель ({{potato}}) дольками. Выложите на пергамент и запекайте при 190 °C примерно 25–35 минут, до мягкости.",
+      "Залейте яйца ({{eggs}}) прохладной водой, доведите до кипения и варите 9–10 минут, до плотного белка и желтка. Охладите и очистите.",
+      "Слейте жидкость с тунца ({{tuna}}). Нарежьте огурец ({{cucumber}}), помидор ({{tomato}}) и яйца.",
+      "Смешайте греческий йогурт ({{greek-yogurt}}) с горчицей ({{mustard}}), заправьте салат и подайте рядом с картофелем."
+    ],
+    "methods": [
+      "Духовка",
+      "Плита"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Духовка",
+      "Форма или противень",
+      "Кастрюля"
+    ],
+    "activeMinutes": 15,
+    "totalMinutes": 40,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 900.4,
+      "protein": 95.60000000000001,
+      "fat": 18.4,
+      "carbs": 80.00000000000001
+    },
+    "estimatedYieldGrams": 1250,
+    "nutrition": {
+      "kcal": 450.2,
+      "protein": 47.800000000000004,
+      "fat": 9.2,
+      "carbs": 40.00000000000001
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 50 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены. Для КБЖУ принят греческий йогурт 5%.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Используйте продукты из списка и ориентиры в шагах.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_4_2026-12-06_19-46-22.jpg — день 12, ужин."
+  },
+  {
+    "id": "dietitian-day-13-brunch",
+    "slug": "dietitian-day-13-brunch",
+    "title": "Овсянка со слабосолёным лососем, авокадо и яйцом",
+    "description": "Завтрак/обед из дня 13 присланного меню.",
+    "category": "Завтраки",
+    "day": 13,
+    "meal": "Завтрак/обед",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "oats",
+        "name": "Овсяная крупа",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 100,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "100 г"
+      },
+      {
+        "productId": "porridge-water",
+        "name": "Вода для каши (ориентир)",
+        "group": "Овощи и зелень",
+        "includeInShopping": false,
+        "amount": 360,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "360 г"
+      },
+      {
+        "productId": "salted-salmon",
+        "name": "Лосось слабосолёный",
+        "group": "Рыба",
+        "includeInShopping": true,
+        "amount": 140,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "140 г"
+      },
+      {
+        "productId": "eggs",
+        "name": "Яйца куриные",
+        "group": "Яйца",
+        "includeInShopping": true,
+        "amount": 2,
+        "minAmount": null,
+        "unit": "шт.",
+        "quantity": "2 шт."
+      },
+      {
+        "productId": "avocado",
+        "name": "Авокадо",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 100,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "100 г"
+      },
+      {
+        "productId": "greek-yogurt",
+        "name": "Греческий йогурт",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 100,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "100 г"
+      },
+      {
+        "productId": "cucumber",
+        "name": "Огурец",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "wholegrain-bread",
+        "name": "Хлеб цельнозерновой",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 80,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "80 г"
+      },
+      {
+        "productId": "lemon-juice",
+        "name": "Лимонный сок",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": null,
+        "minAmount": null,
+        "unit": null,
+        "quantity": "по вкусу"
+      },
+      {
+        "productId": "herbs",
+        "name": "Свежая зелень",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": null,
+        "minAmount": null,
+        "unit": null,
+        "quantity": "по вкусу"
+      }
+    ],
+    "steps": [
+      "В чашу TM6 влейте воду ({{porridge-water}}), всыпьте овсяные хлопья ({{oats}}). Готовьте 12 минут / 90 °C / обратное вращение / скорость 1. Мерный стаканчик установлен. Если хлопья ещё жёсткие, продолжите 2–3 минуты в том же режиме. Большую закладку делите на партии в пределах отметки MAX 2,2 л.",
+      "Залейте яйца ({{eggs}}) прохладной водой, доведите до кипения и варите 9–10 минут, до плотного белка и желтка. Охладите и очистите.",
+      "Смешайте греческий йогурт ({{greek-yogurt}}) с лимонным соком ({{lemon-juice}}) и рубленой зеленью ({{herbs}}).",
+      "Выложите на овсянку слабосолёный лосось ({{salted-salmon}}), нарезанное авокадо ({{avocado}}) и яйцо. Подайте с соусом, огурцом ({{cucumber}}) и хлебом ({{wholegrain-bread}})."
+    ],
+    "methods": [
+      "Thermomix",
+      "Плита"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Чаша TM6",
+      "Лопатка",
+      "Кастрюля"
+    ],
+    "activeMinutes": 12,
+    "totalMinutes": 25,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 1281,
+      "protein": 73.2,
+      "fat": 58.2,
+      "carbs": 105.30000000000001
+    },
+    "estimatedYieldGrams": 1150,
+    "nutrition": {
+      "kcal": 640.5,
+      "protein": 36.6,
+      "fat": 29.1,
+      "carbs": 52.650000000000006
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 50 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены. Для КБЖУ принят греческий йогурт 5%. Вода для варки овсянки — рабочий ориентир.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Используйте продукты из списка и ориентиры в шагах.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_8_2026-12-06_19-46-22.jpg — день 13, завтрак/обед."
+  },
+  {
+    "id": "dietitian-day-13-dinner",
+    "slug": "dietitian-day-13-dinner",
+    "title": "Курица с готовой гречкой, фетой и квашеной капустой",
+    "description": "Ужин из дня 13 присланного меню.",
+    "category": "Ужины",
+    "day": 13,
+    "meal": "Ужин",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "chicken-thigh",
+        "name": "Куриное мясо без кожи и костей",
+        "group": "Мясо и птица",
+        "includeInShopping": true,
+        "amount": 400,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "400 г"
+      },
+      {
+        "productId": "buckwheat-cooked",
+        "name": "Гречка в готовом виде",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 360,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "360 г"
+      },
+      {
+        "productId": "feta",
+        "name": "Фета",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 60,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "60 г"
+      },
+      {
+        "productId": "tomato",
+        "name": "Помидор",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "cucumber",
+        "name": "Огурец",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "sauerkraut",
+        "name": "Квашеная капуста",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "sour-cream",
+        "name": "Сметана 10%",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 60,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "60 г"
+      },
+      {
+        "productId": "olive-oil",
+        "name": "Оливковое масло",
+        "group": "Масла и приправы",
+        "includeInShopping": true,
+        "amount": 10,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "10 г"
+      },
+      {
+        "productId": "herbs",
+        "name": "Свежая зелень",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": null,
+        "minAmount": null,
+        "unit": null,
+        "quantity": "по вкусу"
+      },
+      {
+        "productId": "paprika",
+        "name": "Паприка",
+        "group": "Масла и приправы",
+        "includeInShopping": true,
+        "amount": null,
+        "minAmount": null,
+        "unit": null,
+        "quantity": "по вкусу"
+      },
+      {
+        "productId": "garlic",
+        "name": "Чеснок",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": null,
+        "minAmount": null,
+        "unit": null,
+        "quantity": "по вкусу"
+      }
+    ],
+    "steps": [
+      "Отмерьте куриное мясо без кожи и костей ({{chicken-thigh}}). Натрите паприкой ({{paprika}}), чесноком ({{garlic}}) и специями. Запекайте при 190 °C примерно 25–35 минут. Проверьте термометром: в центре должно быть не менее 74 °C.",
+      "Если гречка ещё сухая, сварите её по упаковке, затем отвесьте указанное количество готовой крупы ({{buckwheat-cooked}}).",
+      "Нарежьте помидор ({{tomato}}) и огурец ({{cucumber}}). Добавьте фету ({{feta}}), зелень ({{herbs}}) и оливковое масло ({{olive-oil}}).",
+      "Подайте курицу и гречку с салатом, квашеной капустой ({{sauerkraut}}) и сметаной ({{sour-cream}})."
+    ],
+    "methods": [
+      "Духовка",
+      "Плита"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Духовка",
+      "Форма или противень",
+      "Кастрюля",
+      "Кухонный термометр"
+    ],
+    "activeMinutes": 18,
+    "totalMinutes": 45,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 1238.3999999999999,
+      "protein": 106.35999999999999,
+      "fat": 48.13999999999999,
+      "carbs": 79.38000000000001
+    },
+    "estimatedYieldGrams": 1390,
+    "nutrition": {
+      "kcal": 619.1999999999999,
+      "protein": 53.17999999999999,
+      "fat": 24.069999999999997,
+      "carbs": 39.690000000000005
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 50 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены. Курица рассчитана как сырое мясо бедра без кожи и костей. Гречка указана в готовом виде.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Используйте продукты из списка и ориентиры в шагах.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_8_2026-12-06_19-46-22.jpg — день 13, ужин."
+  },
+  {
+    "id": "dietitian-day-14-brunch",
+    "slug": "dietitian-day-14-brunch",
+    "title": "Лаваш с тунцом, авокадо, яйцом и фетой",
+    "description": "Завтрак/обед из дня 14 присланного меню.",
+    "category": "Завтраки",
+    "day": 14,
+    "meal": "Завтрак/обед",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "lavash",
+        "name": "Лаваш",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 140,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "140 г"
+      },
+      {
+        "productId": "tuna",
+        "name": "Тунец в собственном соку",
+        "group": "Рыба",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "avocado",
+        "name": "Авокадо",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 100,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "100 г"
+      },
+      {
+        "productId": "eggs",
+        "name": "Яйца куриные",
+        "group": "Яйца",
+        "includeInShopping": true,
+        "amount": 2,
+        "minAmount": null,
+        "unit": "шт.",
+        "quantity": "2 шт.",
+        "gramsPerPiece": 60
+      },
+      {
+        "productId": "greek-yogurt",
+        "name": "Греческий йогурт",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 100,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "100 г"
+      },
+      {
+        "productId": "feta",
+        "name": "Фета",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 50,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "50 г"
+      },
+      {
+        "productId": "cucumber-lettuce",
+        "name": "Огурец и листья салата (общая масса)",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      }
+    ],
+    "steps": [
+      "Залейте яйца ({{eggs}}) прохладной водой, доведите до кипения и варите 9–10 минут, до плотного белка и желтка. Охладите и очистите.",
+      "Слейте жидкость с тунца ({{tuna}}) и разомните его вилкой. Нарежьте авокадо ({{avocado}}) и огурец. Огурец и листья салата отмерьте вместе ({{cucumber-lettuce}}).",
+      "Смажьте лаваш ({{lavash}}) греческим йогуртом ({{greek-yogurt}}). Выложите овощи, тунец, нарезанное яйцо и фету ({{feta}}), подогните края и сверните."
+    ],
+    "methods": [
+      "Плита"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Кастрюля"
+    ],
+    "activeMinutes": 15,
+    "totalMinutes": 22,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 1208.8,
+      "protein": 99.91999999999999,
+      "fat": 46.15,
+      "carbs": 90.89
+    },
+    "estimatedYieldGrams": 910,
+    "nutrition": {
+      "kcal": 604.4,
+      "protein": 49.959999999999994,
+      "fat": 23.075,
+      "carbs": 45.445
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 60 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены. Для КБЖУ принят греческий йогурт 5%. Для общей массы огурца и листьев салата в расчёте приняты равные доли.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Используйте продукты из списка и ориентиры в шагах.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_5_2026-12-06_19-46-22.jpg — день 14, завтрак/обед."
+  },
+  {
+    "id": "dietitian-day-14-dinner",
+    "slug": "dietitian-day-14-dinner",
+    "title": "Куриная печень в сметане с морковью и гречкой",
+    "description": "Ужин из дня 14 присланного меню.",
+    "category": "Ужины",
+    "day": 14,
+    "meal": "Ужин",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "chicken-liver",
+        "name": "Куриная печень",
+        "group": "Мясо и птица",
+        "includeInShopping": true,
+        "amount": 600,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "600 г"
+      },
+      {
+        "productId": "olive-oil",
+        "name": "Оливковое масло",
+        "group": "Масла и приправы",
+        "includeInShopping": true,
+        "amount": 2,
+        "minAmount": null,
+        "unit": "ч. л.",
+        "quantity": "2 ч. л."
+      },
+      {
+        "productId": "buckwheat",
+        "name": "Гречневая крупа, сухая",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 120,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "120 г"
+      },
+      {
+        "productId": "sour-cream",
+        "name": "Сметана 10%",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "carrot",
+        "name": "Морковь",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 140,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "140 г"
+      },
+      {
+        "productId": "cucumber",
+        "name": "Огурец",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "bread",
+        "name": "Хлеб",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 60,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "60 г"
+      }
+    ],
+    "steps": [
+      "Отмерьте гречку ({{buckwheat}}) в сухом виде. Сварите в кастрюле по пропорциям и времени на упаковке.",
+      "Натрите морковь ({{carrot}}) и тушите её на оливковом масле ({{olive-oil}}) 4–5 минут. Удалите плёнки с куриной печени ({{chicken-liver}}), нарежьте её одинаковыми кусками.",
+      "Добавьте печень, готовьте на среднем огне, перемешивая, затем влейте сметану ({{sour-cream}}). Тушите на слабом огне до готовности. Проверьте термометром: в центре должно быть не менее 74 °C.",
+      "Подайте печень с гречкой, свежим огурцом ({{cucumber}}) и хлебом ({{bread}})."
+    ],
+    "methods": [
+      "Плита",
+      "Сковорода"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Кастрюля",
+      "Антипригарная сковорода",
+      "Лопатка",
+      "Кухонный термометр"
+    ],
+    "activeMinutes": 15,
+    "totalMinutes": 40,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 1680,
+      "protein": 130.46,
+      "fat": 64.16,
+      "carbs": 128.72
+    },
+    "estimatedYieldGrams": 1380,
+    "nutrition": {
+      "kcal": 840,
+      "protein": 65.23,
+      "fat": 32.08,
+      "carbs": 64.36
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 50 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Используйте продукты из списка и ориентиры в шагах.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_5_2026-12-06_19-46-22.jpg — день 14, ужин."
+  },
+  {
+    "id": "dietitian-day-15-brunch",
+    "slug": "dietitian-day-15-brunch",
+    "title": "Омлет, тосты с ветчиной и сыром и протеиновый батончик",
+    "description": "Завтрак/обед из дня 15 присланного меню.",
+    "category": "Завтраки",
+    "day": 15,
+    "meal": "Завтрак/обед",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "eggs",
+        "name": "Яйца куриные",
+        "group": "Яйца",
+        "includeInShopping": true,
+        "amount": 4,
+        "minAmount": null,
+        "unit": "шт.",
+        "quantity": "4 шт.",
+        "gramsPerPiece": 60
+      },
+      {
+        "productId": "olive-oil",
+        "name": "Оливковое масло",
+        "group": "Масла и приправы",
+        "includeInShopping": true,
+        "amount": 2,
+        "minAmount": null,
+        "unit": "ч. л.",
+        "quantity": "2 ч. л."
+      },
+      {
+        "productId": "milk-2.5",
+        "name": "Молоко 2,5%",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 80,
+        "minAmount": null,
+        "unit": "мл",
+        "quantity": "80 мл"
+      },
+      {
+        "productId": "chicken-ham",
+        "name": "Ветчина куриная",
+        "group": "Мясо и птица",
+        "includeInShopping": true,
+        "amount": 120,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "120 г"
+      },
+      {
+        "productId": "hard-cheese",
+        "name": "Сыр твёрдый",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 50,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "50 г"
+      },
+      {
+        "productId": "avocado",
+        "name": "Авокадо",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 80,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "80 г"
+      },
+      {
+        "productId": "vegetables",
+        "name": "Овощи (состав в фото не уточнён)",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 240,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "240 г"
+      },
+      {
+        "productId": "wholegrain-bread",
+        "name": "Хлеб цельнозерновой",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 120,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "120 г"
+      },
+      {
+        "productId": "protein-bar",
+        "name": "Протеиновый батончик (до 200 ккал за штуку)",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 2,
+        "minAmount": null,
+        "unit": "шт.",
+        "quantity": "2 шт."
+      }
+    ],
+    "steps": [
+      "Взбейте яйца ({{eggs}}) с молоком ({{milk-2.5}}). Разогрейте оливковое масло ({{olive-oil}}), вылейте смесь и готовьте под крышкой до полностью схватившейся середины.",
+      "Подсушите цельнозерновой хлеб ({{wholegrain-bread}}) в тостере или на сухой сковороде.",
+      "Разложите по тостам куриную ветчину ({{chicken-ham}}) и твёрдый сыр ({{hard-cheese}}). Подайте с авокадо ({{avocado}}) и свежими овощами ({{vegetables}}).",
+      "Протеиновый батончик ({{protein-bar}}) подайте отдельно. В исходнике — до 200 ккал на один батончик."
+    ],
+    "methods": [
+      "Сковорода"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Антипригарная сковорода",
+      "Лопатка"
+    ],
+    "activeMinutes": 12,
+    "totalMinutes": 20,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 1650.0480000000002,
+      "protein": 120.96719999999999,
+      "fat": 83.56,
+      "carbs": 89.53280000000001
+    },
+    "estimatedYieldGrams": 1050,
+    "nutrition": {
+      "kcal": 825.0240000000001,
+      "protein": 60.483599999999996,
+      "fat": 41.78,
+      "carbs": 44.766400000000004
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 60 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены. Для овощей без расшифровки приняты огурец и помидор поровну. Батончик включён в КБЖУ и вес по этикетке Barebells Chocolate Dough (55 г, 200 ккал на штуку). Углеводы приведены без клетчатки и полиолов. У другого батончика показатели могут отличаться.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Используйте продукты из списка и ориентиры в шагах.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_7_2026-12-06_19-46-22.jpg — день 15, завтрак/обед."
+  },
+  {
+    "id": "dietitian-day-15-dinner",
+    "slug": "dietitian-day-15-dinner",
+    "title": "Паста с курицей в томатном соусе, салатом и хлебом",
+    "description": "Ужин из дня 15 присланного меню.",
+    "category": "Ужины",
+    "day": 15,
+    "meal": "Ужин",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "partialNutrition": true,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "pasta",
+        "name": "Макароны",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 160,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "160 г"
+      },
+      {
+        "productId": "chicken",
+        "name": "Филе куриное",
+        "group": "Мясо и птица",
+        "includeInShopping": true,
+        "amount": 400,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "400 г"
+      },
+      {
+        "productId": "tomato-sauce",
+        "name": "Готовый томатный соус",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "parmesan",
+        "name": "Пармезан",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 20,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "20 г"
+      },
+      {
+        "productId": "vegetables",
+        "name": "Овощи (состав в фото не уточнён)",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": null,
+        "minAmount": null,
+        "unit": null,
+        "quantity": "масса не уточнена"
+      },
+      {
+        "productId": "lemon-juice",
+        "name": "Лимонный сок",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": null,
+        "minAmount": null,
+        "unit": null,
+        "quantity": "по вкусу"
+      },
+      {
+        "productId": "herbs",
+        "name": "Свежая зелень",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": null,
+        "minAmount": null,
+        "unit": null,
+        "quantity": "по вкусу"
+      },
+      {
+        "productId": "olive-oil",
+        "name": "Оливковое масло",
+        "group": "Масла и приправы",
+        "includeInShopping": true,
+        "amount": 2,
+        "minAmount": null,
+        "unit": "ч. л.",
+        "quantity": "2 ч. л."
+      },
+      {
+        "productId": "wholegrain-bread",
+        "name": "Хлеб цельнозерновой",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 60,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "60 г"
+      }
+    ],
+    "steps": [
+      "Отмерьте пасту ({{pasta}}) в сухом виде. Сварите в кастрюле по пропорциям и времени на упаковке.",
+      "Нарежьте куриное филе ({{chicken}}) небольшими кусочками и прогрейте на антипригарной сковороде. Добавьте томатный соус ({{tomato-sauce}}), потушите до готовности. Проверьте термометром: в центре должно быть не менее 74 °C.",
+      "Перемешайте с пастой, приправьте специями и зеленью ({{herbs}}), посыпьте пармезаном ({{parmesan}}). При необходимости подлейте немного варочной воды.",
+      "Вымойте и нарежьте овощи для салата ({{vegetables}}), заправьте оливковым маслом ({{olive-oil}}) и лимонным соком ({{lemon-juice}}). Подайте салат и хлеб ({{wholegrain-bread}}) отдельно."
+    ],
+    "methods": [
+      "Плита",
+      "Сковорода"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Кастрюля",
+      "Антипригарная сковорода",
+      "Лопатка",
+      "Кухонный термометр"
+    ],
+    "activeMinutes": 15,
+    "totalMinutes": 30,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 1427.2,
+      "protein": 125.2,
+      "fat": 31.8,
+      "carbs": 149.6
+    },
+    "estimatedYieldGrams": 970,
+    "nutrition": {
+      "kcal": 713.6,
+      "protein": 62.6,
+      "fat": 15.9,
+      "carbs": 74.8
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 50 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены. Готовый томатный соус рассчитан по справочному значению. Сверьте его КБЖУ с этикеткой своей упаковки. Для салата на фото стоит «1 ч. л.» у свежих овощей. Масса овощей требует уточнения. КБЖУ и ориентир выхода рассчитаны без этих овощей.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Используйте продукты из списка и ориентиры в шагах.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_7_2026-12-06_19-46-22.jpg — день 15, ужин."
+  },
+  {
+    "id": "dietitian-day-16-brunch",
+    "slug": "dietitian-day-16-brunch",
+    "title": "Тосты с тунцом, авокадо, фетой и яйцом",
+    "description": "Завтрак/обед из дня 16 присланного меню.",
+    "category": "Завтраки",
+    "day": 16,
+    "meal": "Завтрак/обед",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "wholegrain-bread",
+        "name": "Хлеб цельнозерновой",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 180,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "180 г"
+      },
+      {
+        "productId": "tuna",
+        "name": "Тунец в собственном соку",
+        "group": "Рыба",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "eggs",
+        "name": "Яйца куриные",
+        "group": "Яйца",
+        "includeInShopping": true,
+        "amount": 2,
+        "minAmount": null,
+        "unit": "шт.",
+        "quantity": "2 шт.",
+        "gramsPerPiece": 60
+      },
+      {
+        "productId": "avocado",
+        "name": "Авокадо",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 80,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "80 г"
+      },
+      {
+        "productId": "feta",
+        "name": "Фета",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 50,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "50 г"
+      },
+      {
+        "productId": "cream-cheese",
+        "name": "Крем-сыр",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 60,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "60 г"
+      },
+      {
+        "productId": "tomato",
+        "name": "Помидор",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "herbs",
+        "name": "Свежая зелень",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": null,
+        "minAmount": null,
+        "unit": null,
+        "quantity": "по вкусу"
+      }
+    ],
+    "steps": [
+      "Подсушите цельнозерновой хлеб ({{wholegrain-bread}}) в тостере или на сухой сковороде.",
+      "Доведите воду в небольшой кастрюле до слабого кипения. Разбейте яйца ({{eggs}}) по одному в чашку и аккуратно опустите в воду. Готовьте пашот до плотного белка и желтка, достаньте шумовкой.",
+      "Намажьте тосты крем-сыром ({{cream-cheese}}). Слейте жидкость с тунца ({{tuna}}). Нарежьте авокадо ({{avocado}}) и помидоры ({{tomato}}).",
+      "Разложите на тостах зелень ({{herbs}}), авокадо, тунец, помидор и фету ({{feta}}). Сверху положите яйца."
+    ],
+    "methods": [
+      "Плита",
+      "Сковорода"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Кастрюля",
+      "Антипригарная сковорода",
+      "Лопатка"
+    ],
+    "activeMinutes": 15,
+    "totalMinutes": 22,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 1294.8,
+      "protein": 97.41999999999999,
+      "fat": 57.57,
+      "carbs": 89.09
+    },
+    "estimatedYieldGrams": 890,
+    "nutrition": {
+      "kcal": 647.4,
+      "protein": 48.709999999999994,
+      "fat": 28.785,
+      "carbs": 44.545
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 60 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Используйте продукты из списка и ориентиры в шагах.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_9_2026-12-06_19-46-22.jpg — день 16, завтрак/обед."
+  },
+  {
+    "id": "dietitian-day-16-dinner",
+    "slug": "dietitian-day-16-dinner",
+    "title": "Тортилья с куриным фаршем, сулугуни и горчичным соусом",
+    "description": "Ужин из дня 16 присланного меню.",
+    "category": "Ужины",
+    "day": 16,
+    "meal": "Ужин",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "tortilla",
+        "name": "Тортилья",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 130,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "130 г"
+      },
+      {
+        "productId": "suluguni",
+        "name": "Сулугуни",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 60,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "60 г"
+      },
+      {
+        "productId": "chicken-mince",
+        "name": "Фарш из куриного филе",
+        "group": "Мясо и птица",
+        "includeInShopping": true,
+        "amount": 400,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "400 г"
+      },
+      {
+        "productId": "sour-cream-15",
+        "name": "Сметана 15%",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 60,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "60 г"
+      },
+      {
+        "productId": "dijon-mustard",
+        "name": "Дижонская горчица",
+        "group": "Масла и приправы",
+        "includeInShopping": true,
+        "amount": 20,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "20 г"
+      },
+      {
+        "productId": "lettuce",
+        "name": "Листья салата",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 30,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "30 г"
+      },
+      {
+        "productId": "tomato",
+        "name": "Помидор",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 100,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "100 г"
+      }
+    ],
+    "steps": [
+      "Смешайте сметану ({{sour-cream-15}}) с дижонской горчицей ({{dijon-mustard}}). Натрите сулугуни ({{suluguni}}), вымойте листья салата ({{lettuce}}), нарежьте помидоры ({{tomato}}).",
+      "Приправьте куриный фарш ({{chicken-mince}}) и тонко распределите по тортильям ({{tortilla}} суммарно). На разогретую антипригарную сковороду выкладывайте фаршем вниз.",
+      "Когда снизу мясо схватится, переверните чистой лопаткой, добавьте сыр и прогрейте под крышкой. Проверьте термометром: в центре должно быть не менее 74 °C.",
+      "Снимите тортильи, добавьте соус, салат и помидор, сложите пополам."
+    ],
+    "methods": [
+      "Сковорода"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Антипригарная сковорода",
+      "Лопатка",
+      "Кухонный термометр"
+    ],
+    "activeMinutes": 15,
+    "totalMinutes": 30,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 1196.5,
+      "protein": 116.60000000000002,
+      "fat": 44.46000000000001,
+      "carbs": 71.34
+    },
+    "estimatedYieldGrams": 700,
+    "nutrition": {
+      "kcal": 598.25,
+      "protein": 58.30000000000001,
+      "fat": 22.230000000000004,
+      "carbs": 35.67
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 50 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Используйте продукты из списка и ориентиры в шагах.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_9_2026-12-06_19-46-22.jpg — день 16, ужин."
+  },
+  {
+    "id": "dietitian-day-17-brunch",
+    "slug": "dietitian-day-17-brunch",
+    "title": "Молочная овсянка с бананом, йогуртом, ягодами и орехами",
+    "description": "Завтрак/обед из дня 17 присланного меню.",
+    "category": "Завтраки",
+    "day": 17,
+    "meal": "Завтрак/обед",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "oats",
+        "name": "Овсяная крупа",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 140,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "140 г"
+      },
+      {
+        "productId": "milk-1.5",
+        "name": "Молоко 1,5%",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 400,
+        "minAmount": null,
+        "unit": "мл",
+        "quantity": "400 мл"
+      },
+      {
+        "productId": "porridge-water",
+        "name": "Вода для каши (ориентир)",
+        "group": "Овощи и зелень",
+        "includeInShopping": false,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "banana",
+        "name": "Банан, мякоть",
+        "group": "Фрукты и ягоды",
+        "includeInShopping": true,
+        "amount": 240,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "240 г"
+      },
+      {
+        "productId": "sweetener",
+        "name": "Подсластитель",
+        "group": "Масла и приправы",
+        "includeInShopping": true,
+        "amount": null,
+        "minAmount": null,
+        "unit": null,
+        "quantity": "по вкусу"
+      },
+      {
+        "productId": "greek-yogurt",
+        "name": "Греческий йогурт",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 300,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "300 г"
+      },
+      {
+        "productId": "walnuts",
+        "name": "Грецкие орехи",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 20,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "20 г"
+      },
+      {
+        "productId": "berries",
+        "name": "Ягоды",
+        "group": "Фрукты и ягоды",
+        "includeInShopping": true,
+        "amount": 100,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "100 г"
+      }
+    ],
+    "steps": [
+      "В чашу TM6 влейте воду ({{porridge-water}}) и молоко ({{milk-1.5}}), всыпьте овсяные хлопья ({{oats}}). Готовьте 12 минут / 90 °C / обратное вращение / скорость 1. Мерный стаканчик установлен. Если хлопья ещё жёсткие, продолжите 2–3 минуты в том же режиме. Большую закладку делите на партии в пределах отметки MAX 2,2 л.",
+      "Нарежьте банан ({{banana}}), промойте и обсушите ягоды ({{berries}}), порубите грецкие орехи ({{walnuts}}).",
+      "Разложите кашу по мискам, добавьте подсластитель ({{sweetener}}), греческий йогурт ({{greek-yogurt}}), банан, ягоды и орехи."
+    ],
+    "methods": [
+      "Thermomix"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Чаша TM6",
+      "Лопатка"
+    ],
+    "activeMinutes": 10,
+    "totalMinutes": 20,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 1387.9199999999998,
+      "protein": 64.76400000000001,
+      "fat": 45.13999999999999,
+      "carbs": 173.47600000000003
+    },
+    "estimatedYieldGrams": 1400,
+    "nutrition": {
+      "kcal": 693.9599999999999,
+      "protein": 32.382000000000005,
+      "fat": 22.569999999999997,
+      "carbs": 86.73800000000001
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 50 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены. Для КБЖУ принят греческий йогурт 5%. Ягоды рассчитаны по среднему для клубники и черники. Вода для варки овсянки — рабочий ориентир.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Используйте продукты из списка и ориентиры в шагах.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_10_2026-12-06_19-46-22.jpg — день 17, завтрак/обед."
+  },
+  {
+    "id": "dietitian-day-17-dinner",
+    "slug": "dietitian-day-17-dinner",
+    "title": "Курица с булгуром и салатом с фетой",
+    "description": "Ужин из дня 17 присланного меню.",
+    "category": "Ужины",
+    "day": 17,
+    "meal": "Ужин",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "chicken",
+        "name": "Филе куриное",
+        "group": "Мясо и птица",
+        "includeInShopping": true,
+        "amount": 500,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "500 г"
+      },
+      {
+        "productId": "bulgur",
+        "name": "Булгур",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 160,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "160 г"
+      },
+      {
+        "productId": "cucumber-tomato",
+        "name": "Огурец + помидор (общая масса, пропорция не указана)",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 500,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "500 г"
+      },
+      {
+        "productId": "feta",
+        "name": "Фета",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 60,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "60 г"
+      },
+      {
+        "productId": "olive-oil",
+        "name": "Оливковое масло",
+        "group": "Масла и приправы",
+        "includeInShopping": true,
+        "amount": 20,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "20 г"
+      }
+    ],
+    "steps": [
+      "Отмерьте булгур ({{bulgur}}) в сухом виде. Сварите в кастрюле по пропорциям и времени на упаковке.",
+      "Приправьте филе ({{chicken}}) и запекайте при 190 °C примерно 20–30 минут по толщине. Проверьте термометром: в центре должно быть не менее 74 °C. Дайте мясу постоять несколько минут, затем нарежьте.",
+      "Вымойте и нарежьте огурец и помидор ({{cucumber-tomato}} суммарно). Раскрошите фету ({{feta}}), заправьте салат оливковым маслом ({{olive-oil}}). Подайте с курицей и булгуром."
+    ],
+    "methods": [
+      "Духовка",
+      "Плита"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Духовка",
+      "Форма или противень",
+      "Кастрюля",
+      "Кухонный термометр"
+    ],
+    "activeMinutes": 15,
+    "totalMinutes": 40,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 1568.1000000000001,
+      "protein": 144.22,
+      "fat": 48.61,
+      "carbs": 116.30999999999999
+    },
+    "estimatedYieldGrams": 1390,
+    "nutrition": {
+      "kcal": 784.0500000000001,
+      "protein": 72.11,
+      "fat": 24.305,
+      "carbs": 58.154999999999994
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 50 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены. Для КБЖУ огурец и помидор приняты поровну.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Используйте продукты из списка и ориентиры в шагах.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_10_2026-12-06_19-46-22.jpg — день 17, ужин."
+  },
+  {
+    "id": "dietitian-day-18-brunch",
+    "slug": "dietitian-day-18-brunch",
+    "title": "Сырники с ягодами, йогуртом и мёдом",
+    "description": "Завтрак/обед из дня 18 присланного меню.",
+    "category": "Завтраки",
+    "day": 18,
+    "meal": "Завтрак/обед",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "curd-5",
+        "name": "Творог 5%",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 400,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "400 г"
+      },
+      {
+        "productId": "sweetener",
+        "name": "Подсластитель",
+        "group": "Масла и приправы",
+        "includeInShopping": true,
+        "amount": null,
+        "minAmount": null,
+        "unit": null,
+        "quantity": "по вкусу"
+      },
+      {
+        "productId": "eggs",
+        "name": "Яйца куриные",
+        "group": "Яйца",
+        "includeInShopping": true,
+        "amount": 2,
+        "minAmount": null,
+        "unit": "шт.",
+        "quantity": "2 шт."
+      },
+      {
+        "productId": "wheat-flour",
+        "name": "Пшеничная мука",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 120,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "120 г"
+      },
+      {
+        "productId": "berries",
+        "name": "Ягоды",
+        "group": "Фрукты и ягоды",
+        "includeInShopping": true,
+        "amount": 300,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "300 г"
+      },
+      {
+        "productId": "greek-yogurt",
+        "name": "Греческий йогурт",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "honey",
+        "name": "Мёд",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 20,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "20 г"
+      },
+      {
+        "productId": "coconut-oil",
+        "name": "Кокосовое масло",
+        "group": "Масла и приправы",
+        "includeInShopping": true,
+        "amount": 20,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "20 г"
+      }
+    ],
+    "steps": [
+      "Разомните творог ({{curd-5}}) вилкой. Добавьте яйца ({{eggs}}), подсластитель ({{sweetener}}) и пшеничную муку ({{wheat-flour}}), перемешайте. Часть отмеренной муки можно оставить для формовки.",
+      "Сформируйте небольшие плоские сырники. Разогрейте кокосовое масло ({{coconut-oil}}) и готовьте на умеренно слабом огне примерно по 3–5 минут с каждой стороны, до схватившейся середины.",
+      "Подайте с ягодами ({{berries}}), греческим йогуртом ({{greek-yogurt}}) и мёдом ({{honey}})."
+    ],
+    "methods": [
+      "Сковорода"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Антипригарная сковорода",
+      "Лопатка"
+    ],
+    "activeMinutes": 15,
+    "totalMinutes": 30,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 1650.6,
+      "protein": 113.11999999999999,
+      "fat": 62,
+      "carbs": 151.79999999999998
+    },
+    "estimatedYieldGrams": 1160,
+    "nutrition": {
+      "kcal": 825.3,
+      "protein": 56.559999999999995,
+      "fat": 31,
+      "carbs": 75.89999999999999
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 50 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены. Для КБЖУ принят греческий йогурт 5%. Ягоды рассчитаны по среднему для клубники и черники. Для расчёта принят творог 5% и пшеничная мука. В исходнике жирность творога и вид муки не уточнены.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Используйте продукты из списка и ориентиры в шагах.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_2_2026-12-06_19-46-22.jpg — день 18, завтрак/обед."
+  },
+  {
+    "id": "dietitian-day-18-dinner",
+    "slug": "dietitian-day-18-dinner",
+    "title": "Лосось с печёным картофелем и йогуртовой заправкой",
+    "description": "Ужин из дня 18 присланного меню.",
+    "category": "Ужины",
+    "day": 18,
+    "meal": "Ужин",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "salmon",
+        "name": "Лосось, свежее филе",
+        "group": "Рыба",
+        "includeInShopping": true,
+        "amount": 360,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "360 г"
+      },
+      {
+        "productId": "potato",
+        "name": "Картофель",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 600,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "600 г"
+      },
+      {
+        "productId": "vegetables",
+        "name": "Овощи (состав в фото не уточнён)",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 500,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "500 г"
+      },
+      {
+        "productId": "olive-oil",
+        "name": "Оливковое масло",
+        "group": "Масла и приправы",
+        "includeInShopping": true,
+        "amount": 20,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "20 г"
+      },
+      {
+        "productId": "greek-yogurt",
+        "name": "Греческий йогурт",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 100,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "100 г"
+      },
+      {
+        "productId": "herbs",
+        "name": "Свежая зелень",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": null,
+        "minAmount": null,
+        "unit": null,
+        "quantity": "по вкусу"
+      },
+      {
+        "productId": "garlic",
+        "name": "Чеснок",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": null,
+        "minAmount": null,
+        "unit": null,
+        "quantity": "по вкусу"
+      },
+      {
+        "productId": "lemon-juice",
+        "name": "Лимонный сок",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": null,
+        "minAmount": null,
+        "unit": null,
+        "quantity": "по вкусу"
+      }
+    ],
+    "steps": [
+      "Нарежьте картофель ({{potato}}) дольками. Перемешайте с оливковым маслом ({{olive-oil}}), разложите на противне и запекайте при 190 °C примерно 30–40 минут.",
+      "Приправьте лосось ({{salmon}}) лимонным соком ({{lemon-juice}}) и специями. Поставьте в духовку в отдельной форме за 12–20 минут до готовности картофеля. Ориентир готовности рыбы — 63 °C в самой толстой части.",
+      "Вымойте и нарежьте свежие овощи ({{vegetables}}).",
+      "Смешайте греческий йогурт ({{greek-yogurt}}) с зеленью ({{herbs}}) и чесноком ({{garlic}}) по вкусу. Заправьте салат и подайте с рыбой и картофелем."
+    ],
+    "methods": [
+      "Духовка"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Духовка",
+      "Форма или противень",
+      "Кухонный термометр"
+    ],
+    "activeMinutes": 15,
+    "totalMinutes": 50,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 1570.3,
+      "protein": 96.63999999999999,
+      "fat": 77.83,
+      "carbs": 113.85
+    },
+    "estimatedYieldGrams": 1530,
+    "nutrition": {
+      "kcal": 785.15,
+      "protein": 48.31999999999999,
+      "fat": 38.915,
+      "carbs": 56.925
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 50 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены. Для овощей без расшифровки приняты огурец и помидор поровну. Для КБЖУ принят греческий йогурт 5%.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Используйте продукты из списка и ориентиры в шагах.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_2_2026-12-06_19-46-22.jpg — день 18, ужин."
+  },
+  {
+    "id": "dietitian-day-19-brunch",
+    "slug": "dietitian-day-19-brunch",
+    "title": "Овсяные хлопья с йогуртом, ягодами, бананом и арахисовой пастой",
+    "description": "Завтрак/обед из дня 19 присланного меню.",
+    "category": "Завтраки",
+    "day": 19,
+    "meal": "Завтрак/обед",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "greek-yogurt",
+        "name": "Греческий йогурт",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 500,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "500 г"
+      },
+      {
+        "productId": "oats",
+        "name": "Овсяная крупа",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 140,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "140 г"
+      },
+      {
+        "productId": "banana",
+        "name": "Банан, мякоть",
+        "group": "Фрукты и ягоды",
+        "includeInShopping": true,
+        "amount": 240,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "240 г"
+      },
+      {
+        "productId": "berries",
+        "name": "Ягоды",
+        "group": "Фрукты и ягоды",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "peanut",
+        "name": "Арахисовая паста",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 30,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "30 г"
+      }
+    ],
+    "steps": [
+      "Смешайте овсяные хлопья ({{oats}}) с греческим йогуртом ({{greek-yogurt}}). Дайте размягчиться в холодильнике. Для заготовки на ночь накройте ёмкость.",
+      "Перед подачей нарежьте банан ({{banana}}), добавьте ягоды ({{berries}}) и арахисовую пасту ({{peanut}})."
+    ],
+    "methods": [
+      "Без нагрева"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы"
+    ],
+    "activeMinutes": 10,
+    "totalMinutes": 10,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 1483,
+      "protein": 74.74000000000001,
+      "fat": 51.31999999999999,
+      "carbs": 173
+    },
+    "estimatedYieldGrams": 1110,
+    "nutrition": {
+      "kcal": 741.5,
+      "protein": 37.370000000000005,
+      "fat": 25.659999999999997,
+      "carbs": 86.5
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 50 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены. Для КБЖУ принят греческий йогурт 5%. Ягоды рассчитаны по среднему для клубники и черники. Время в карточке — без замачивания. Для КБЖУ приняты сухие цельнозерновые хлопья.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Как на фото, хлопья можно предварительно подсушить 10–15 минут в духовке при 160 °C, остудить и добавить к йогурту.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_1_2026-12-06_19-46-22.jpg — день 19, завтрак/обед."
+  },
+  {
+    "id": "dietitian-day-19-dinner",
+    "slug": "dietitian-day-19-dinner",
+    "title": "Куриное филе с гречкой, кабачком, перцем и фетой",
+    "description": "Ужин из дня 19 присланного меню.",
+    "category": "Ужины",
+    "day": 19,
+    "meal": "Ужин",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "chicken",
+        "name": "Филе куриное",
+        "group": "Мясо и птица",
+        "includeInShopping": true,
+        "amount": 440,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "440 г"
+      },
+      {
+        "productId": "buckwheat",
+        "name": "Гречневая крупа, сухая",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 180,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "180 г"
+      },
+      {
+        "productId": "zucchini-pepper",
+        "name": "Кабачок и сладкий перец (общая масса)",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 500,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "500 г"
+      },
+      {
+        "productId": "olive-oil",
+        "name": "Оливковое масло",
+        "group": "Масла и приправы",
+        "includeInShopping": true,
+        "amount": 30,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "30 г"
+      },
+      {
+        "productId": "feta",
+        "name": "Фета",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 60,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "60 г"
+      }
+    ],
+    "steps": [
+      "Отмерьте гречку ({{buckwheat}}) в сухом виде. Сварите в кастрюле по пропорциям и времени на упаковке.",
+      "Приправьте филе ({{chicken}}) и запекайте при 190 °C примерно 20–30 минут по толщине. Проверьте термометром: в центре должно быть не менее 74 °C. Дайте мясу постоять несколько минут, затем нарежьте.",
+      "Нарежьте кабачок и сладкий перец ({{zucchini-pepper}} вместе). На оливковом масле ({{olive-oil}}) сначала тушите перец 3–4 минуты, затем добавьте кабачок и готовьте до мягкости.",
+      "В конце добавьте раскрошенную фету ({{feta}}). Подайте овощи с курицей и гречкой."
+    ],
+    "methods": [
+      "Духовка",
+      "Плита",
+      "Сковорода"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Духовка",
+      "Форма или противень",
+      "Кастрюля",
+      "Антипригарная сковорода",
+      "Лопатка",
+      "Кухонный термометр"
+    ],
+    "activeMinutes": 18,
+    "totalMinutes": 45,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 1693.8000000000002,
+      "protein": 136.42000000000002,
+      "fat": 61.84,
+      "carbs": 129.81
+    },
+    "estimatedYieldGrams": 1410,
+    "nutrition": {
+      "kcal": 846.9000000000001,
+      "protein": 68.21000000000001,
+      "fat": 30.92,
+      "carbs": 64.905
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 50 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены. Гречка принята в сухом виде, поскольку в описании её предлагают сварить. Для общей массы кабачка и перца приняты равные доли.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Используйте продукты из списка и ориентиры в шагах.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_1_2026-12-06_19-46-22.jpg — день 19, ужин."
+  },
+  {
+    "id": "dietitian-day-20-brunch",
+    "slug": "dietitian-day-20-brunch",
+    "title": "Тёплый лаваш с творогом, фетой и помидорами",
+    "description": "Завтрак/обед из дня 20 присланного меню.",
+    "category": "Завтраки",
+    "day": 20,
+    "meal": "Завтрак/обед",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "lavash",
+        "name": "Лаваш",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "curd-5",
+        "name": "Творог 5%",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 400,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "400 г"
+      },
+      {
+        "productId": "feta",
+        "name": "Фета",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 60,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "60 г"
+      },
+      {
+        "productId": "tomato",
+        "name": "Помидор",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 300,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "300 г"
+      },
+      {
+        "productId": "greek-yogurt",
+        "name": "Греческий йогурт",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 100,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "100 г"
+      }
+    ],
+    "steps": [
+      "Разомните творог ({{curd-5}}) и фету ({{feta}}) вилкой, вмешайте греческий йогурт ({{greek-yogurt}}).",
+      "Нарежьте помидоры ({{tomato}}) и дайте стечь лишнему соку. Разложите творожную смесь и помидоры по лавашу ({{lavash}}). Подогните края и сверните.",
+      "Прогрейте рулеты швом вниз на сухой сковороде 1–2 минуты, затем переверните и прогрейте вторую сторону."
+    ],
+    "methods": [
+      "Сковорода"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Антипригарная сковорода",
+      "Лопатка"
+    ],
+    "activeMinutes": 12,
+    "totalMinutes": 20,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 1359.4,
+      "protein": 106.22,
+      "fat": 40.78,
+      "carbs": 138.36
+    },
+    "estimatedYieldGrams": 1060,
+    "nutrition": {
+      "kcal": 679.7,
+      "protein": 53.11,
+      "fat": 20.39,
+      "carbs": 69.18
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 50 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены. Для КБЖУ принят греческий йогурт 5%.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Используйте продукты из списка и ориентиры в шагах.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_3_2026-12-06_19-46-22.jpg — день 20, завтрак/обед."
+  },
+  {
+    "id": "dietitian-day-20-dinner",
+    "slug": "dietitian-day-20-dinner",
+    "title": "Паста с куриным филе, томатным соусом и пармезаном",
+    "description": "Ужин из дня 20 присланного меню.",
+    "category": "Ужины",
+    "day": 20,
+    "meal": "Ужин",
+    "collection": "dietitians",
+    "dietitianPart": 2,
+    "servings": 2,
+    "portions": "2 порции по исходному меню",
+    "ingredients": [
+      {
+        "productId": "pasta",
+        "name": "Макароны",
+        "group": "Крупы и сухие продукты",
+        "includeInShopping": true,
+        "amount": 200,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "200 г"
+      },
+      {
+        "productId": "chicken",
+        "name": "Филе куриное",
+        "group": "Мясо и птица",
+        "includeInShopping": true,
+        "amount": 400,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "400 г"
+      },
+      {
+        "productId": "tomato-sauce",
+        "name": "Готовый томатный соус",
+        "group": "Овощи и зелень",
+        "includeInShopping": true,
+        "amount": 300,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "300 г"
+      },
+      {
+        "productId": "parmesan",
+        "name": "Пармезан",
+        "group": "Молочные и безлактозные продукты",
+        "includeInShopping": true,
+        "amount": 30,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "30 г"
+      },
+      {
+        "productId": "olive-oil",
+        "name": "Оливковое масло",
+        "group": "Масла и приправы",
+        "includeInShopping": true,
+        "amount": 20,
+        "minAmount": null,
+        "unit": "г",
+        "quantity": "20 г"
+      }
+    ],
+    "steps": [
+      "Отмерьте пасту ({{pasta}}) в сухом виде. Сварите в кастрюле по пропорциям и времени на упаковке.",
+      "Нарежьте куриное филе ({{chicken}}) небольшими ломтиками. Обжарьте на части оливкового масла ({{olive-oil}} на всю закладку), влейте томатный соус ({{tomato-sauce}}) и потушите до готовности. Проверьте термометром: в центре должно быть не менее 74 °C.",
+      "Добавьте отваренную пасту и оставшееся оливковое масло, перемешайте и посыпьте пармезаном ({{parmesan}})."
+    ],
+    "methods": [
+      "Плита",
+      "Сковорода"
+    ],
+    "equipment": [
+      "Нож",
+      "Доска",
+      "Весы",
+      "Кастрюля",
+      "Антипригарная сковорода",
+      "Лопатка",
+      "Кухонный термометр"
+    ],
+    "activeMinutes": 15,
+    "totalMinutes": 30,
+    "status": "testing",
+    "scaleStepQuantities": true,
+    "showServingNutrition": true,
+    "customServingWeight": true,
+    "nutritionTotal": {
+      "kcal": 1594.3,
+      "protein": 129.9,
+      "fat": 44.6,
+      "carbs": 157.7
+    },
+    "estimatedYieldGrams": 1130,
+    "nutrition": {
+      "kcal": 797.15,
+      "protein": 64.95,
+      "fat": 22.3,
+      "carbs": 78.85
+    },
+    "nutritionNote": "Оценка по отмеренным ингредиентам. Для яйца использовано 50 г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены. Готовый томатный соус рассчитан по справочному значению. Сверьте его КБЖУ с этикеткой своей упаковки.",
+    "batchNote": "Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.",
+    "substitutions": "Используйте продукты из списка и ориентиры в шагах.",
+    "tolerance": "Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.",
+    "storage": "Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.",
+    "source": "photo_3_2026-12-06_19-46-22.jpg — день 20, ужин."
   }
 ]

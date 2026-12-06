@@ -7,9 +7,12 @@ const formatCode = ts.transpileModule(formatSource, { compilerOptions: { module:
 const { formatRecipeStep } = await import(`data:text/javascript;base64,${Buffer.from(formatCode).toString('base64')}`);
 const all=JSON.parse(await readFile(new URL('../src/generated/recipes.json',import.meta.url),'utf8'));
 const recipes=all.filter(r=>r.collection==='dietitians');
-assert.equal(recipes.length,30);
-assert.deepEqual([...new Set(recipes.map(r=>r.day))],[1,2,3,4,5,6,7,8,9,10]);
-for(const day of [1,2,3,4,5,6,7,8,9,10]) assert.deepEqual(recipes.filter(r=>r.day===day).map(r=>r.category),['Завтраки','Обеды','Ужины']);
+assert.equal(recipes.length,52);
+assert.deepEqual([...new Set(recipes.map(r=>r.day))],Array.from({ length:20 },(_,index)=>index+1));
+const secondPart = recipes.filter(r=>r.dietitianPart===2);
+assert.equal(secondPart.length,22);
+assert.ok(recipes.every(r=>(r.dietitianPart===2)===(r.day>=11)));
+for(let day=1;day<=20;day+=1) assert.deepEqual(recipes.filter(r=>r.day===day).map(r=>r.meal),day<=12?['Завтрак','Обед','Ужин']:['Завтрак/обед','Ужин']);
 const get=(day,meal)=>recipes.find(r=>r.id===`dietitian-day-${day}-${meal}`);
 const amount=(day,meal,id)=>get(day,meal).ingredients.filter(i=>i.productId===id).reduce((sum,i)=>sum+i.amount,0);
 // Day 2 quantities, including the updated shakshuka on a two-person basis.
@@ -90,6 +93,24 @@ const scaledLunch = get(4,'lunch').steps.map(step=>formatRecipeStep(step,get(4,'
 assert.match(scaledLunch, /3 ч\. л\. для запекания/);
 assert.match(scaledLunch, /15 г для салата/);
 assert.ok(!get(3,'lunch').ingredients.find(i=>i.productId==='water').includeInShopping);
+assert.equal(amount(11,'lunch','rice'),110);
+assert.equal(amount(12,'lunch','cream-10'),100);
+assert.equal(amount(13,'dinner','buckwheat-cooked'),360);
+assert.equal(amount(14,'dinner','chicken-liver'),600);
+assert.equal(amount(15,'brunch','protein-bar'),2);
+assert.equal(get(15,'dinner').ingredients.find(i=>i.productId==='vegetables').amount,null);
+assert.equal(get(15,'dinner').partialNutrition,true);
+assert.equal(amount(16,'dinner','sour-cream-15'),60);
+assert.equal(amount(17,'brunch','milk-1.5'),400);
+assert.equal(amount(18,'brunch','berries'),300);
+assert.equal(amount(19,'dinner','buckwheat'),180);
+assert.equal(amount(20,'dinner','tomato-sauce'),300);
+assert.equal(get(17,'brunch').ingredients.find(i=>i.productId==='porridge-water').includeInShopping,false);
+assert.match(get(16,'brunch').steps.map(step=>formatRecipeStep(step,get(16,'brunch'),1)).join(' '), /1 шт\. · ≈ 60 г/);
+for(const r of secondPart){
+ assert.ok(r.source.includes('_2026-12-06_19-46-22.jpg'),r.id);
+ for(const item of r.ingredients) assert.ok(r.steps.some(step=>step.includes(`{{${item.productId}}}`)),`${r.id}: ${item.productId}`);
+}
 for(const r of recipes){
  assert.equal(r.servings,2);
  assert.ok(r.methods.length>0);
@@ -102,10 +123,10 @@ for(const r of recipes){
  for(const [k,key] of ['kcal','protein','fat','carbs'].entries()){
   const sum=r.ingredients.reduce((total,i)=>{
    if(i.amount===null)return total;
-   const grams=i.amount*({ 'шт.':50, 'ч. л.':4.5, 'мл':1.03, 'долька':7 }[i.unit] ?? 1);
+   const grams=i.amount*(i.gramsPerPiece ?? (i.productId==='protein-bar'?55:({ 'шт.':50, 'ч. л.':4.5, 'мл':1.03, 'долька':7 }[i.unit] ?? 1)));
    return total+dietitianProducts[i.productId][k+2]*grams/100;
   },0);
   assert.ok(Math.abs(sum-r.nutritionTotal[key])<0.001);
  }
 }
-console.log('Validated all 30 source-photo recipes, cooked weights, scaled steps and nutrition.');
+console.log('Validated all 52 source-photo recipes across both parts, cooked weights, scaled steps and nutrition.');

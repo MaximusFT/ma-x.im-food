@@ -30,11 +30,12 @@ function RecipeDetailsContent({ recipe }: { recipe: Recipe }) {
   const searchParams = useSearchParams();
   const isWaffle = recipe.collection === 'waffles' ||
     (recipe.methods.includes('Вафельница') && searchParams.get('from') === 'waffles');
+  const dietitianHref = recipe.dietitianPart === 2 ? '/dietitians/part-2' : '/dietitians';
 
   return (
     <div className="mx-auto max-w-7xl px-5 py-8 lg:px-8 lg:py-14">
       <Link
-        href={isWaffle ? '/waffles' : isHomeDessert ? '/desserts' : recipe.collection === 'dietitians' ? '/dietitians' : recipe.collection === 'fodmap' ? '/fodmap' : '/'}
+        href={isWaffle ? '/waffles' : isHomeDessert ? '/desserts' : recipe.collection === 'dietitians' ? dietitianHref : recipe.collection === 'fodmap' ? '/fodmap' : '/'}
         className="inline-flex min-h-11 items-center gap-2 rounded-xl text-sm font-semibold text-gray-600 transition hover:text-gray-950"
       >
         <ArrowLeft size={18} />

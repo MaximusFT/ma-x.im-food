@@ -37,7 +37,7 @@ export function RecipeScaleControl({ recipe, servings, onChange }: { recipe: Rec
     <p role="status" className="mt-3 font-semibold text-[#15803d]">Размер закладки: ×{formatScale(servings / recipe.servings)} · {formatScale(servings)} порц.</p>
     <p className="mt-2 text-gray-600">{recipe.scaleStepQuantities ? 'Количество продуктов обновляется и в списке, и в шагах приготовления.' : 'В шагах остаются исходные количества; используйте список ниже. Режимы приготовления не пересчитываются.'}</p>
     <details className="mt-2 text-gray-600"><summary className="cursor-pointer font-semibold">Как готовить изменённую закладку</summary>
-    <p className="mt-2">Количества без точной меры («по вкусу») остаются подсказками. Дробное количество яиц можно отмерить после взбивания: 1 яйцо ≈ 50 г без скорлупы.</p>
+    <p className="mt-2">Количества без точной меры («по вкусу») остаются подсказками. Дробное количество яиц можно отмерить после взбивания, взяв нужную долю от массы яйца без скорлупы.</p>
     <p className="mt-2 text-gray-600">{!recipe.scaleStepQuantities && `В тексте шагов указана исходная закладка на ${recipe.servings} порц.; берите количества из пересчитанного списка. `}Время, температура и скорости автоматически не меняются. Большой объём готовьте партиями, не превышая MAX 2,2 л в чаше TM6.</p>
     </details>
   </div>;

@@ -22,6 +22,7 @@ export type Ingredient = {
   unit: string | null;
   quantity: string;
   quantityPrecision?: number;
+  gramsPerPiece?: number;
 };
 
 export type NutritionValues = { kcal: number; protein: number; fat: number; carbs: number };
@@ -49,6 +50,7 @@ export type Recipe = {
   status: 'approved' | 'testing';
   source: string;
   collection?: 'fodmap' | 'home' | 'dietitians' | 'waffles';
+  dietitianPart?: 2;
   menu?: 'document' | 'variety' | 'extras';
   meal?: string;
   // Reference serving values retained only for planned daily totals.
@@ -56,6 +58,7 @@ export type Recipe = {
   nutritionTotal?: NutritionValues;
   showServingNutrition?: boolean;
   customServingWeight?: boolean;
+  partialNutrition?: boolean;
   estimatedYieldGrams?: number;
   nutritionVariations?: Array<{ title: string; additions: Ingredient[]; nutritionTotal: NutritionValues; estimatedYieldGrams: number }>;
   portionWeight?: string;

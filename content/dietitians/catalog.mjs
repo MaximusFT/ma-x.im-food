@@ -1,8 +1,9 @@
 import { preparation } from './preparation.mjs';
+import { partTwo } from './part-2.mjs';
 
 // The source amounts are for one person.
 // Ingredient quantities are per person here and doubled for the shared batch.
-const groups={veg:'Овощи и зелень',meat:'Мясо и птица',fish:'Рыба',eggs:'Яйца',dairy:'Молочные и безлактозные продукты',dry:'Крупы и сухие продукты',oil:'Масла и приправы'};
+const groups={veg:'Овощи и зелень',fruit:'Фрукты и ягоды',meat:'Мясо и птица',fish:'Рыба',eggs:'Яйца',dairy:'Молочные и безлактозные продукты',dry:'Крупы и сухие продукты',oil:'Масла и приправы'};
 // name, group, approximate kcal/protein/fat/carbs per 100 g.
 // References for unspecified foods are explained per recipe.
 export const dietitianProducts={
@@ -81,6 +82,32 @@ Object.assign(dietitianProducts, {
  'potato-baked':['Картофель печёный (вес после приготовления)','veg',93,2.5,0.1,19],
  lemon:['Лимон','veg',29,1.1,0.3,6.5],
  water:['Вода для бульона','veg',0,0,0,0],
+ 'porridge-water':['Вода для каши (ориентир)','veg',0,0,0,0],
+ feta:['Фета','dairy',264,14.2,21.3,4.1],
+ hake:['Филе хека','fish',86,17.2,2.2,0],
+ herbs:['Свежая зелень','veg',36,3,0.8,3],
+ 'cream-10':['Сливки 10%','dairy',119,3,10,4],
+ 'chicken-thigh':['Куриное мясо без кожи и костей','meat',121,19.7,4.1,0],
+ 'buckwheat-cooked':['Гречка в готовом виде','dry',92,3.4,0.6,17.2],
+ sauerkraut:['Квашеная капуста','veg',19,0.9,0.1,1.4],
+ paprika:['Паприка','oil',282,14,13,19],
+ 'cucumber-lettuce':['Огурец и листья салата (общая масса)','veg',15,1.05,0.15,1.9],
+ 'chicken-liver':['Куриная печень','meat',119,16.9,4.8,0.7],
+ buckwheat:['Гречневая крупа, сухая','dry',343,13,3.4,62],
+ 'protein-bar':['Протеиновый батончик (до 200 ккал за штуку)','dry',200/0.55,20/0.55,7/0.55,11/0.55],
+ 'tomato-sauce':['Готовый томатный соус','veg',35,1.5,0.5,5.5],
+ 'sour-cream-15':['Сметана 15%','dairy',162,2.8,15,3.6],
+ 'dijon-mustard':['Дижонская горчица','oil',111,6,6,5],
+ 'milk-1.5':['Молоко 1,5%','dairy',46,3.2,1.5,4.8],
+ banana:['Банан, мякоть','fruit',89,1.1,0.3,20],
+ sweetener:['Подсластитель','oil',0,0,0,0],
+ walnuts:['Грецкие орехи','dry',654,15.2,65.2,7],
+ berries:['Ягоды','fruit',45,0.7,0.4,8.9],
+ 'wheat-flour':['Пшеничная мука','dry',364,10.3,1,73.6],
+ honey:['Мёд','dry',304,0.3,0,82.4],
+ 'coconut-oil':['Кокосовое масло','oil',900,0,100,0],
+ peanut:['Арахисовая паста','dry',588,25,50,14],
+ 'zucchini-pepper':['Кабачок и сладкий перец (общая масса)','veg',24,1.1,0.3,3.15],
 });
 const source=[];
 const add=(day,meal,title,kind,items)=>source.push({day,meal,title,kind,items});
@@ -146,9 +173,10 @@ add(10,'lunch','Курица с булгуром, перцем, морковью
 add(10,'dinner','Лаваш с курицей, моцареллой и овощами','wrap',[
  ['chicken',180,'г'],['lavash',100,'г'],['tomato',100,'г'],['cucumber',100,'г'],['cabbage',80,'г'],['mozzarella',30,'г'],['yogurt',60,'г'],['avocado',40,'г'],['garlic',null,null]]);
 
-const category = { breakfast: 'Завтраки', lunch: 'Обеды', dinner: 'Ужины' };
-const mealLabel = { breakfast: 'Завтрак', lunch: 'Обед', dinner: 'Ужин' };
+const category = { breakfast: 'Завтраки', brunch: 'Завтраки', lunch: 'Обеды', dinner: 'Ужины' };
+const mealLabel = { breakfast: 'Завтрак', brunch: 'Завтрак/обед', lunch: 'Обед', dinner: 'Ужин' };
 const photos = { 1:3, 2:8, 3:9, 4:4, 5:5, 6:6, 7:2, 8:10, 9:1, 10:7 };
+const partTwoPhotos = { 11:6, 12:4, 13:8, 14:5, 15:7, 16:9, 17:10, 18:2, 19:1, 20:3 };
 const utensils = {
   Плита: ['Кастрюля'],
   Сковорода: ['Антипригарная сковорода', 'Лопатка'],
@@ -165,30 +193,38 @@ const estimationNotes = {
   pepper: 'Для перца без указания цвета взяты справочные значения красного перца.',
   cabbage: 'Для КБЖУ принята белокочанная капуста.',
   'greek-yogurt': 'Для КБЖУ принят греческий йогурт 5%.',
+  berries: 'Ягоды рассчитаны по среднему для клубники и черники.',
 };
 const cookedMassFactors = {
   chicken: 0.75, 'chicken-mince': 0.75, turkey: 0.75, 'turkey-mince': 0.78,
   'fillet-unspecified': 0.75, salmon: 0.85, shrimp: 0.85, mushrooms: 0.75,
   rice: 2.8, bulgur: 2.7, pasta: 2.4, spaghetti: 2.4, water: 0.9,
+  hake: 0.85, 'chicken-thigh': 0.75, 'chicken-liver': 0.75, buckwheat: 2.7, 'porridge-water': 0.93,
 };
 const gramsPerUnit = { 'г': 1, 'мл': 1.03, 'шт.': 50, 'ч. л.': 4.5, 'долька': 7 };
-const toGrams = (ingredient) => ingredient.amount === null ? 0 : ingredient.amount * gramsPerUnit[ingredient.unit];
+const toGrams = (ingredient) => ingredient.amount === null ? 0 : ingredient.amount * (
+  ingredient.gramsPerPiece ?? (ingredient.productId === 'protein-bar' ? 55 : gramsPerUnit[ingredient.unit])
+);
 const nutritionKeys = ['kcal', 'protein', 'fat', 'carbs'];
 
 function build(recipe) {
   const { day, meal, kind, title, items } = recipe;
-  const ingredients = items.map(([id, amount, unit]) => ({
+  const secondPart = day in partTwoPhotos;
+  const ingredients = items.map(([id, amount, unit, unmeasured = 'по вкусу']) => ({
     productId: id,
     name: dietitianProducts[id][0],
     group: groups[dietitianProducts[id][1]],
-    includeInShopping: id !== 'water',
+    includeInShopping: id !== 'water' && id !== 'porridge-water',
     amount: amount === null ? null : amount * 2,
     minAmount: null,
     unit,
-    quantity: amount === null ? 'по вкусу' : `${amount * 2} ${unit}`,
+    quantity: amount === null ? unmeasured : `${amount * 2} ${unit}`,
+    ...(id === 'eggs' && recipe.gramsPerEgg ? { gramsPerPiece: recipe.gramsPerEgg } : {}),
   }));
   const has = (id) => ingredients.some((ingredient) => ingredient.productId === id);
-  const [methods, totalMinutes, steps] = preparation(recipe);
+  const [methods, totalMinutes, steps] = recipe.steps
+    ? [recipe.methods, recipe.totalMinutes, recipe.steps]
+    : preparation(recipe);
   const nutritionTotal = Object.fromEntries(nutritionKeys.map((key, index) => [
     key,
     ingredients.reduce((sum, ingredient) => (
@@ -198,10 +234,11 @@ function build(recipe) {
   const estimatedMass = ingredients.reduce((sum, ingredient) => (
     sum + toGrams(ingredient) * (cookedMassFactors[ingredient.productId] ?? 1)
   ), 0);
-  const notes = Object.keys(estimationNotes).filter(has).map((id) => estimationNotes[id]);
+  const notes = Object.keys(estimationNotes).filter((id) => ingredients.some((item) => item.productId === id && item.amount !== null)).map((id) => estimationNotes[id]);
   if (kind === 'turkey-potato') notes.push('КБЖУ и покупки рассчитаны для варианта со шпинатом.');
   if (kind === 'shakshuka') notes.push('Помидоры Baresa рассчитаны по справочному аналогу. Хлеб включён.');
   if (kind === 'eggs-milk') notes.push('КБЖУ включают молоко для варианта с омлетом.');
+  if (recipe.note) notes.push(recipe.note);
   const id = `dietitian-day-${day}-${meal}`;
   return {
     id, slug: id, title,
@@ -209,28 +246,32 @@ function build(recipe) {
       ? 'Домашняя шакшука с помидорами Baresa и зелёным перцем.'
       : `${mealLabel[meal]} из дня ${day} присланного меню.`,
     category: category[meal], day, meal: mealLabel[meal], collection: 'dietitians',
+    ...(secondPart ? { dietitianPart: 2 } : {}),
+    ...(recipe.partialNutrition ? { partialNutrition: true } : {}),
     servings: 2, portions: '2 порции по исходному меню',
     ingredients, steps, methods,
     equipment: ['Нож', 'Доска', 'Весы', ...new Set(methods.flatMap((method) => utensils[method] ?? [])),
       ...(steps.some((step) => /74 °C|63 °C/.test(step)) ? ['Кухонный термометр'] : [])],
-    activeMinutes: null, totalMinutes, status: 'testing',
+    activeMinutes: recipe.activeMinutes ?? null, totalMinutes, status: 'testing',
     scaleStepQuantities: true, showServingNutrition: true, customServingWeight: true,
     nutritionTotal,
     estimatedYieldGrams: kind === 'shakshuka' ? 800 : Math.round(estimatedMass / 10) * 10,
     nutrition: Object.fromEntries(nutritionKeys.map((key) => [key, nutritionTotal[key] / 2])),
-    nutritionNote: ['Оценка по ингредиентам вместе с гарниром, хлебом и соусом из списка. Яйцо без скорлупы принято за 50 г, чайная ложка масла за 4,5 г. Неотмеренные приправы, лимонный сок и чеснок в числах не учтены.', ...notes].join(' '),
+    nutritionNote: [secondPart
+      ? `Оценка по отмеренным ингредиентам. Для яйца использовано ${recipe.gramsPerEgg ?? 50} г, для чайной ложки масла — 4,5 г. Добавки без количества в числах не учтены.`
+      : 'Оценка по ингредиентам вместе с гарниром, хлебом и соусом из списка. Яйцо без скорлупы принято за 50 г, чайная ложка масла за 4,5 г. Неотмеренные приправы, лимонный сок и чеснок в числах не учтены.', ...notes].join(' '),
     batchNote: 'Исходные количества на человека удвоены. Вес с пометкой «готовый» отмеряется после приготовления. Крупы и паста без такой пометки приняты сухими.',
-    substitutions: kind === 'turkey-potato'
+    substitutions: recipe.substitutions ?? (kind === 'turkey-potato'
       ? 'Авторский вариант — брокколи вместо шпината. Масса для выбранной закладки указана в шаге.'
-      : 'Продукты и варианты подачи указаны по фотографии, за исключением домашней версии шакшуки.',
+      : secondPart ? 'Используйте продукты из списка и ориентиры в шагах.' : 'Продукты и варианты подачи указаны по фотографии, за исключением домашней версии шакшуки.'),
     tolerance: 'Состав перенесён из присланного меню. Индивидуальную переносимость оценивайте по знакомым продуктам и порциям.',
     storage: has('rice') || has('rice-cooked')
       ? 'Рис охладите в течение часа, уберите в холодильник и используйте за 24 часа. Разогревайте один раз до горячего центра. Салат и заправку держите отдельно.'
       : 'Остатки быстро охладите, уберите в холодильник в течение двух часов и используйте за 48 часов. Свежие овощи, соусы и слабосолёную рыбу храните отдельно по сроку на упаковке.',
     source: kind === 'shakshuka'
       ? 'Домашняя версия пользователя от 3 декабря 2026 на основе фото дня 2.'
-      : `photo_${photos[day]}_2026-11-27_20-18-35.jpg — день ${day}, ${mealLabel[meal].toLowerCase()}.`,
+      : `photo_${secondPart ? partTwoPhotos[day] + '_2026-12-06_19-46-22' : photos[day] + '_2026-11-27_20-18-35'}.jpg — день ${day}, ${mealLabel[meal].toLowerCase()}.`,
   };
 }
 
-export const dietitianRecipes = source.map(build);
+export const dietitianRecipes = [...source, ...partTwo].map(build);

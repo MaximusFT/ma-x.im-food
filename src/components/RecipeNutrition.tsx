@@ -29,7 +29,7 @@ export function RecipeNutrition({ recipe, servings }: { recipe: Recipe; servings
     : density;
 
   return <section className="mt-5 rounded-2xl bg-green-50 p-5 text-sm leading-6 text-gray-700" aria-label={recipe.showServingNutrition ? "Пищевая ценность" : "Пищевая ценность на 100 грамм"}>
-    <h2 className="font-semibold text-gray-950">{perServing ? 'КБЖУ на одну порцию' : 'КБЖУ на 100 г готового блюда'}</h2>
+    <h2 className="font-semibold text-gray-950">{perServing ? 'КБЖУ на одну порцию' : 'КБЖУ на 100 г готового блюда'}{recipe.partialNutrition && ' · частичный расчёт'}</h2>
     {recipe.showServingNutrition && total && (
       <div role="group" aria-label="Единица расчёта КБЖУ" className="mt-3 flex flex-wrap gap-2">
         <button type="button" aria-pressed={!perServing} onClick={() => setBasis('100g')} className="min-h-11 rounded-xl border border-green-200 bg-white px-3 font-semibold aria-pressed:bg-green-200">На 100 г</button>

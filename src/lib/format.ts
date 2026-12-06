@@ -11,7 +11,8 @@ export function formatIngredientQuantity(ingredient: Ingredient, servings: numbe
   if (ingredient.minAmount !== null) {
     return `${formatAmount(ingredient.minAmount * ratio, ingredient.quantityPrecision)}–${maximum} ${ingredient.unit}`;
   }
-  return `${maximum} ${ingredient.unit}`;
+  const grams = ingredient.gramsPerPiece ? ` · ≈ ${formatAmount(ingredient.amount * ratio * ingredient.gramsPerPiece)} г` : '';
+  return `${maximum} ${ingredient.unit}${grams}`;
 }
 
 export function formatRecipeStep(step: string, recipe: Recipe, servings: number) {
