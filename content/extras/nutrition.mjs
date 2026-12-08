@@ -49,13 +49,12 @@ const yields = {
   'home-lactose-free-kefir-pancakes': 370,
   'home-lactose-free-rice-crepes': 620,
   'home-vanilla-curd-souffle': 510,
-  'home-curd-waffles': 400,
   'waffles-lentil': 440, // includes water absorbed by lentils
 };
 const notes = {
   'home-condensed-milk-oreshki': 'Для расчёта приняты 525 г варёной сгущёнки и пакетик ванильного сахара 16 г.',
   'home-apple-charlotte': 'Расчёт сделан по ингредиентам с эритритолом.',
-  'home-curd-waffles': 'В расчёте 55 мл молока из диапазона 50–60 мл.',
+  'home-curd-waffles': 'Для оценки приняты 25 мл молока из диапазона 20–30 мл. Если молоко не понадобится, КБЖУ всей закладки будут немного ниже.',
   'home-vanilla-curd-souffle': 'Для расчёта взяты творог 5% и греческий йогурт 5%.',
 };
 

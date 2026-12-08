@@ -56,6 +56,17 @@ assert.doesNotMatch(halfBatch, /\{\{/);
 const otherRecipe = homeRecipes.find((entry) => !entry.scaleStepQuantities);
 assert.equal(formatRecipeStep(otherRecipe.steps[0], otherRecipe, 2), otherRecipe.steps[0]);
 
+const curdWaffles = homeRecipes.find((recipe) => recipe.id === 'home-curd-waffles');
+const curd = curdWaffles.ingredients.find((ingredient) => ingredient.productId === 'lactose-free-curd');
+const halfWaffles = servingsForIngredient(curd.amount, '115', curdWaffles.servings);
+assert.equal(halfWaffles, 3);
+const waffleSteps = curdWaffles.steps.map((step) => formatRecipeStep(step, curdWaffles, halfWaffles)).join('\n');
+assert.match(waffleSteps, /творог \(115 г\)/);
+assert.match(waffleSteps, /рисовую муку \(27,5 г\) и кукурузный крахмал \(7,5 г\)/);
+assert.match(waffleSteps, /молоко \(10–15 мл/);
+const waffleShopping = aggregateShoppingList([{ recipeId: curdWaffles.id, servings: halfWaffles }], [curdWaffles]);
+assert.equal(waffleShopping.find((item) => item.productId === 'corn-starch').amount, 7.5);
+
 for (const recipe of homeRecipes.filter((entry) => entry.scaleStepQuantities)) {
   for (const step of recipe.steps) {
     assert.doesNotMatch(formatRecipeStep(step, recipe, recipe.servings), /\{\{/, recipe.id);
