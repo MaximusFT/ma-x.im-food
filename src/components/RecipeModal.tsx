@@ -3,8 +3,9 @@
 import { Check, ChefHat, Clock3, Minus, Plus, ShoppingBasket, Users, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import type { Recipe } from '@/data/types';
-import { formatIngredientQuantity, formatRecipeStep } from '@/lib/format';
+import { formatRecipeStep } from '@/lib/format';
 import { useBasket } from './BasketProvider';
+import { RecipeIngredients } from './RecipeIngredients';
 import { RecipeNutrition } from './RecipeNutrition';
 import { RecipeScaleControl } from './RecipeScaleControl';
 import { formatScale } from '@/lib/scaling';
@@ -79,9 +80,7 @@ function RecipeModalContent({ recipe, onClose }: { recipe: Recipe; onClose: () =
                 </div>
               </div>
               <RecipeScaleControl recipe={recipe} servings={servings} onChange={setServings} />
-              <ul className="divide-y divide-gray-100">
-                {recipe.ingredients.map((item, index) => <li key={`${item.productId}-${index}`} className="flex items-start justify-between gap-5 py-4"><span className="text-gray-800">{item.name}</span><strong className="shrink-0 text-gray-950">{formatIngredientQuantity(item, servings, recipe.servings)}</strong></li>)}
-              </ul>
+              <RecipeIngredients recipe={recipe} servings={servings} />
             </section>
 
             <section className="mt-10">

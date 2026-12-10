@@ -28,9 +28,9 @@
         "name": "Яйца",
         "group": "Яйца",
         "includeInShopping": true,
-        "amount": null,
+        "amount": 4,
         "minAmount": null,
-        "unit": null,
+        "unit": "шт.",
         "quantity": "4 шт"
       },
       {
@@ -470,9 +470,9 @@
         "name": "Яйца",
         "group": "Яйца",
         "includeInShopping": true,
-        "amount": null,
+        "amount": 2,
         "minAmount": null,
-        "unit": null,
+        "unit": "шт.",
         "quantity": "2 шт"
       },
       {
@@ -952,9 +952,9 @@
         "name": "Яйца",
         "group": "Яйца",
         "includeInShopping": true,
-        "amount": null,
+        "amount": 4,
         "minAmount": null,
-        "unit": null,
+        "unit": "шт.",
         "quantity": "4 шт"
       },
       {
@@ -1211,9 +1211,9 @@
         "name": "Яйца",
         "group": "Яйца",
         "includeInShopping": true,
-        "amount": null,
+        "amount": 1,
         "minAmount": null,
-        "unit": null,
+        "unit": "шт.",
         "quantity": "1 шт"
       },
       {

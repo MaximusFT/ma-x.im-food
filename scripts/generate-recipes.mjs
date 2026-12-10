@@ -130,17 +130,18 @@ function extractSection(block, startHeading, endHeadings) {
 
 function parseQuantity(value) {
   const normalized = value.replace(',', '.');
-  const match = normalized.match(/(?:всего\s*)?(\d+(?:\.\d+)?)\s*(?:[–-]\s*(\d+(?:\.\d+)?))?\s*(г|мл|шт\.)/i);
+  const match = normalized.match(/(?:всего\s*)?(\d+(?:\.\d+)?)\s*(?:[–-]\s*(\d+(?:\.\d+)?))?\s*(г|мл|шт\.?(?![а-яё]))/i);
   if (!match) {
     return { amount: null, minAmount: null, unit: null, quantity: cleanMarkdown(value) || 'по вкусу' };
   }
 
   const first = Number(match[1]);
   const second = match[2] ? Number(match[2]) : null;
+  const unit = match[3].toLocaleLowerCase('ru');
   return {
     amount: second ?? first,
     minAmount: second ? first : null,
-    unit: match[3].toLocaleLowerCase('ru'),
+    unit: unit === 'шт' ? 'шт.' : unit,
     quantity: cleanMarkdown(value),
   };
 }

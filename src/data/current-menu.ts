@@ -105,7 +105,7 @@ export const currentMenuMainRecipes: Recipe[] = [
     equipment: ['Thermomix TM6', 'антипригарная сковорода', 'лопатка'], methods: ['Thermomix', 'Сковорода', 'До 30 минут'],
     ingredients: [
       ingredient('oats','Овсяные хлопья','Крупы и сухие продукты',50,'г','50 г'), ingredient('lactose-free-milk','Молоко 2,5%','Молочные и безлактозные продукты',50,'мл','50 мл'),
-      ingredient('eggs','Яйца','Яйца',2,'шт.','2 шт. / около 120 г'), ingredient('olive-oil','Оливковое масло','Масла и приправы',5,'г','1 ч. л.'),
+      { ...ingredient('eggs','Яйца','Яйца',2,'шт.','2 шт.'), gramsPerPiece: 60 }, ingredient('olive-oil','Оливковое масло','Масла и приправы',5,'г','1 ч. л.'),
       ingredient('cream-cheese','Крем-сыр','Молочные и безлактозные продукты',55,'г','55 г'), ingredient('light-salted-salmon','Лосось слабосолёный','Рыба',70,'г','70 г'),
       ingredient('avocado','Авокадо','Овощи и зелень',50,'г','50 г'), ingredient('greens','Руккола или шпинат','Овощи и зелень',30,'г','ориентировочно 30 г'),
     ],

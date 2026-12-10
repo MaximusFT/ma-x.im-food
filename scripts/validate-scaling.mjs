@@ -9,7 +9,7 @@ async function load(path) {
 }
 const { servingsForIngredient } = await load('../src/lib/scaling.ts');
 const { aggregateShoppingList } = await load('../src/lib/shopping.ts');
-const { formatIngredientQuantity, formatRecipeStep } = await load('../src/lib/format.ts');
+const { formatEggPowderAlternative, formatIngredientQuantity, formatRecipeStep } = await load('../src/lib/format.ts');
 const { nutritionPer100g } = await load('../src/lib/nutrition.ts');
 const near = (actual, expected) => assert.ok(Math.abs(actual - expected) < 1e-9, `${actual} != ${expected}`);
 near(servingsForIngredient(200, '230', 2), 2.3);
@@ -72,5 +72,20 @@ for (const recipe of homeRecipes.filter((entry) => entry.scaleStepQuantities)) {
     assert.doesNotMatch(formatRecipeStep(step, recipe, recipe.servings), /\{\{/, recipe.id);
   }
 }
+
+const cutlets = homeRecipes.find((entry) => entry.id === 'home-chopped-chicken-cutlets');
+const eggs = cutlets.ingredients.find((item) => item.productId === 'eggs');
+assert.equal(formatEggPowderAlternative(eggs, cutlets, 18), 'Или разведите 25 г порошка из цельных яиц в 75 мл воды.');
+assert.match(formatEggPowderAlternative(eggs, cutlets, 9), /12,5 г .+ 37,5 мл/);
+assert.match(formatEggPowderAlternative({ ...eggs, gramsPerPiece: 60 }, cutlets, 18), /30 г .+ 90 мл/);
+const weighedEggs = { ...eggs, productId: 'eggs-weighed', amount: 121, unit: 'г' };
+assert.match(formatEggPowderAlternative(weighedEggs, cutlets, 18), /30,25 г .+ 90,75 мл/);
+assert.equal(formatEggPowderAlternative(eggs, { ...cutlets, id: 'dietitian-day-2-breakfast' }, 18), 'Здесь нужны яйца целиком.');
+assert.match(formatEggPowderAlternative(eggs, { ...cutlets, id: 'dietitian-day-5-breakfast' }, 18), /^Для омлета/);
+assert.equal(formatEggPowderAlternative({ ...eggs, productId: 'egg-whites' }, cutlets, 18), 'Здесь нужны отдельно яичные белки.');
+assert.equal(formatEggPowderAlternative(cutlets.ingredients[0], cutlets, 18), null);
+const exportedRecipes = JSON.parse(await readFile(new URL('../src/generated/recipes.json', import.meta.url), 'utf8'));
+const bakedEggs = exportedRecipes.find((entry) => entry.id === 'yaichnaya-zapekanka-s-brokkoli-i-tvorozhnym-syrom');
+assert.match(formatEggPowderAlternative(bakedEggs.ingredients.find((item) => item.productId === 'eggs'), bakedEggs, bakedEggs.servings), /50 г .+ 150 мл/);
 
 console.log('Validated ingredient scaling, invalid amounts, ranges, fractional shopping persistence, nutrition per 100 g and scaled cooking steps.');

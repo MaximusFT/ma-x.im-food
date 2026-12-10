@@ -5,8 +5,9 @@ import { useSearchParams } from 'next/navigation';
 import { ArrowLeft, Check, ChefHat, Clock3, Minus, Plus, ShoppingBasket, Users } from 'lucide-react';
 import { useState } from 'react';
 import type { Recipe } from '@/data/types';
-import { formatIngredientQuantity, formatRecipeStep } from '@/lib/format';
+import { formatRecipeStep } from '@/lib/format';
 import { useBasket } from './BasketProvider';
+import { RecipeIngredients } from './RecipeIngredients';
 import { RecipeNutrition } from './RecipeNutrition';
 import { RecipeScaleControl } from './RecipeScaleControl';
 import { formatScale } from '@/lib/scaling';
@@ -104,16 +105,7 @@ function RecipeDetailsContent({ recipe }: { recipe: Recipe }) {
             </div>
 
             <RecipeScaleControl recipe={recipe} servings={servings} onChange={setServings} />
-            <ul className="divide-y divide-gray-100">
-              {recipe.ingredients.map((ingredient, index) => (
-                <li key={`${ingredient.productId}-${index}`} className="flex items-start justify-between gap-5 py-4">
-                  <span className="text-gray-800">{ingredient.name}</span>
-                  <span className="shrink-0 font-semibold text-gray-950">
-                    {formatIngredientQuantity(ingredient, servings, recipe.servings)}
-                  </span>
-                </li>
-              ))}
-            </ul>
+            <RecipeIngredients recipe={recipe} servings={servings} />
           </section>
 
           <section className="mt-12">
