@@ -1,6 +1,7 @@
 // Saved home recipes, independent of the FODMAP menus. Unknown quantities stay unknown.
 import { item } from './ingredients.mjs';
 import { waffleRecipes } from './waffles.mjs';
+import { breadAndCutlets } from './bread-and-cutlets.mjs';
 import { withHomeNutrition } from './nutrition.mjs';
 const cold = 'Без нагрева / обычное вращение; мерный стаканчик установлен. Соскрести со стенок.';
 const hot = 'Обычное вращение; мерный стаканчик снят, корзинка на крышке вместо стаканчика.';
@@ -374,5 +375,6 @@ export const homeRecipes = [
     ],batchNote:`${batch} Креветки — диапазон 150–250 г, точное количество в исходнике не сообщено; покупки используют верхнюю границу. Масса дорады включает голову и кости. Рыба варится в кастрюле, не в чаше. Исторические сроки годности конкретных упаковок и старое утверждение о текущей дате не перенесены в рецепт.`,
     tolerance:'Содержит томаты, лук, белую часть порея и чеснок. Не является адаптацией под текущие исключения Маши и не отмечен Low FODMAP. Это сохранённый общий рецепт.',source:'Вставленный текст.txt — рыбный суп, прислан 2026-11-21'
   }),
+  ...breadAndCutlets.map(({ id, ...data }) => recipe(id, data)),
   ...waffleRecipes,
 ].map(withHomeNutrition);

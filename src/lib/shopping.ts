@@ -12,6 +12,7 @@ export type ShoppingItem = {
   group: string;
   amount: number | null;
   unit: string | null;
+  quantityPrecision?: number;
   hasUnquantifiedAmount: boolean;
   recipeTitles: string[];
 };
@@ -44,6 +45,9 @@ export function aggregateShoppingList(basket: BasketItem[], recipes: Recipe[]) {
       const scaledAmount = ingredient.amount === null ? null : ingredient.amount * ratio;
 
       if (existing) {
+        if (ingredient.quantityPrecision !== undefined) {
+          existing.quantityPrecision = Math.max(existing.quantityPrecision ?? 1, ingredient.quantityPrecision);
+        }
         if (scaledAmount !== null) {
           if (existing.unit === null || existing.unit === ingredient.unit) {
             existing.amount = (existing.amount ?? 0) + scaledAmount;
@@ -63,6 +67,7 @@ export function aggregateShoppingList(basket: BasketItem[], recipes: Recipe[]) {
         group: ingredient.group,
         amount: scaledAmount,
         unit: ingredient.unit,
+        quantityPrecision: ingredient.quantityPrecision,
         hasUnquantifiedAmount: scaledAmount === null,
         recipeTitles: [recipe.title],
       });

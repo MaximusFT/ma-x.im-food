@@ -115,7 +115,7 @@ export function ShoppingPage() {
                       </span>
                       <span className={`shrink-0 text-base font-semibold ${checked ? 'text-gray-400' : 'text-gray-950'}`}>
                         {item.amount !== null && item.unit
-                          ? `${formatAmount(item.amount)} ${item.unit}${item.hasUnquantifiedAmount ? ' + по вкусу' : ''}`
+                          ? `${formatAmount(item.amount, item.quantityPrecision)} ${item.unit}${item.hasUnquantifiedAmount ? ' + по вкусу' : ''}`
                           : 'по вкусу'}
                       </span>
                     </label>

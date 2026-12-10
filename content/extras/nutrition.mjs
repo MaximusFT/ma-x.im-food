@@ -5,6 +5,10 @@ const reference = {
   apple: [52, 0.3, 0.2, 11.4],
   pear: [57, 0.4, 0.1, 12.1],
   'wheat-flour': [364, 10.3, 1, 73.6],
+  'bread-flour': [361, 12, 1.66, 70.1],
+  'skim-milk-powder': [362, 36.2, 0.77, 52],
+  'instant-yeast': [325, 40.4, 7.61, 14.3],
+  'sweet-paprika': [282, 14.1, 12.9, 19.1],
   'oat-flour': [404, 14.7, 9.1, 59.2],
   'corn-flour': [361, 6.9, 3.9, 70.7],
   'coconut-flour': [347, 20, 12, 19],
@@ -38,7 +42,7 @@ reference['gluten-free-oat-flour'] = reference['oat-flour'];
 reference['lactose-free-kefir'] = reference.kefir;
 
 const gramsPerCount = { eggs: 50, 'egg-whites': 33, 'vanilla-sugar': 16 };
-const gramsPerTeaspoon = { cinnamon: 2.6, 'baking-soda': 4.6, 'baking-powder': 4, 'olive-oil': 4.5 };
+const gramsPerTeaspoon = { cinnamon: 2.6, 'baking-soda': 4.6, 'baking-powder': 4, 'olive-oil': 4.5, nutmeg: 2.2, 'sweet-paprika': 2.3 };
 const gramsPerTablespoon = { 'neutral-oil': 13.5, 'vinegar-9': 15, 'sour-cream-18': 15, 'corn-flour': 8, 'rice-flour': 10 };
 const units = { 'шт.': gramsPerCount, 'пак.': gramsPerCount, 'ч. л.': gramsPerTeaspoon, 'ст. л.': gramsPerTablespoon };
 const yields = {
@@ -56,6 +60,8 @@ const notes = {
   'home-apple-charlotte': 'Расчёт сделан по ингредиентам с эритритолом.',
   'home-curd-waffles': 'Для оценки приняты 25 мл молока из диапазона 20–30 мл. Если молоко не понадобится, КБЖУ всей закладки будут немного ниже.',
   'home-vanilla-curd-souffle': 'Для расчёта взяты творог 5% и греческий йогурт 5%.',
+  'home-sandwich-bread': 'Оценочный выход — 430 г. Дрожжи рассчитаны по справочному составу сухих пекарских дрожжей. Мука для подпыла не учтена.',
+  'home-chopped-chicken-cutlets': 'Оценочный выход — 1080 г (18 котлет). Учтены 2 яйца по 50 г без скорлупы, йогурт 5% и все 10 г оливкового масла. Чёрный перец не учтён.',
 };
 
 function ingredientGrams(ingredient) {
@@ -67,7 +73,7 @@ function ingredientGrams(ingredient) {
 }
 
 export function withHomeNutrition(recipe) {
-  if (recipe.category !== 'Десерты' && recipe.collection !== 'waffles') return recipe;
+  if (recipe.category !== 'Десерты' && recipe.collection !== 'waffles' && !recipe.estimatedYieldGrams) return recipe;
   const totals = [0, 0, 0, 0];
   let ingredientMass = 0;
   for (const ingredient of recipe.ingredients) {
@@ -82,11 +88,11 @@ export function withHomeNutrition(recipe) {
   return {
     ...recipe,
     nutritionTotal: { kcal, protein, fat, carbs },
-    estimatedYieldGrams: yields[recipe.id] ?? Math.round(ingredientMass * 0.86 / 10) * 10,
+    estimatedYieldGrams: recipe.estimatedYieldGrams ?? yields[recipe.id] ?? Math.round(ingredientMass * 0.86 / 10) * 10,
     showServingNutrition: true,
     customServingWeight: true,
     nutritionNote: [
-      'КБЖУ рассчитаны по справочным значениям основных ингредиентов. Одно яйцо принято за 50 г без скорлупы. Необязательные добавки, масло для смазывания и добавки без количества в расчёт не вошли.',
+      recipe.estimatedYieldGrams ? 'КБЖУ рассчитаны по справочным значениям ингредиентов.' : 'КБЖУ рассчитаны по справочным значениям основных ингредиентов. Одно яйцо принято за 50 г без скорлупы. Необязательные добавки, масло для смазывания и добавки без количества в расчёт не вошли.',
       recipe.ingredients.some((ingredient) => ingredient.productId === 'erythritol') && 'Чистый эритритол принят за 0 ккал и не включён в показанные углеводы.',
       notes[recipe.id],
     ].filter(Boolean).join(' '),
